@@ -202,7 +202,7 @@ export default function App() {
           <h1 ref={titleRef} tabIndex={-1}><Pair value={current.question} /></h1>
           {(screen === 'question' || hintVisible) && <aside className="hint-panel" aria-label={label(t('hint'))}>
             <div className="hint-heading"><Lightbulb aria-hidden="true"/><Pair value={t('hint')}/></div>
-            {hintVisible ? <div className="hint-copy" role="status"><Pair value={current.hint}/></div> : <Action message="showHint" onClick={() => setHintVisible(true)} />}
+            {hintVisible ? <><div className="hint-copy" role="status"><Pair value={current.hint}/></div>{screen === 'question' && <div className="reveal-sparkles" aria-hidden="true"><Firework seed={14}/><Firework seed={19}/></div>}</> : <Action message="showHint" onClick={() => setHintVisible(true)} />}
           </aside>}
         </div>
         {screen === 'question' && <>
