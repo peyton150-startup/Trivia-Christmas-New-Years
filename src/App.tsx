@@ -1,4 +1,4 @@
-import { useEffect, useLayoutEffect, useRef, useState, type ReactNode } from 'react';
+import { useEffect, useLayoutEffect, useRef, useState, type CSSProperties, type ReactNode } from 'react';
 import { ArrowLeft, ArrowRight, BookOpen, Check, CircleHelp, Film, Globe2, Landmark, Lightbulb, Map, Maximize, MessageCircle, Minimize, Mountain, Music2, Settings, Sparkles, Utensils, X } from 'lucide-react';
 import { categories, questions, totalQuestions, type Bilingual, type Question } from './content';
 import { completeQuestion, initialGame, restoreGame, storageKey, undoQuestion, type Game } from './game';
@@ -187,7 +187,7 @@ export default function App() {
         <div className={`firework-grid ${categoryQuestions.every(question => game.completed.includes(question.id)) ? 'category-complete' : ''}`}>{categoryQuestions.map((question, index) => {
           const isCompleted = game.completed.includes(question.id);
           return <button key={question.id} className={`firework ${question.difficulty} ${isCompleted ? 'completed' : ''} ${selecting === question.id ? 'burst' : ''}`}
-            disabled={selecting !== null} aria-label={`${label(t(question.difficulty))} · ${label(t('question'))} ${index + 1} · ${label(t(isCompleted ? 'completed' : 'available'))}`}
+            style={{ '--spark-phase': `${-(index * .73)}s`, '--spark-cycle': `${4 + index % 4}s` } as CSSProperties} disabled={selecting !== null} aria-label={`${label(t(question.difficulty))} · ${label(t('question'))} ${index + 1} · ${label(t(isCompleted ? 'completed' : 'available'))}`}
             onClick={() => selectQuestion(question)}>
             <span className="firework-visual"><Firework seed={index * 11}/><span className="firework-number">{isCompleted ? <Check/> : index + 1}</span></span>
             <Pair value={t(question.difficulty)}/>

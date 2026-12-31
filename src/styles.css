@@ -345,3 +345,40 @@ kbd { min-width: 46px; padding: 5px; text-align: center; background: #080F23; bo
 .quality-off .distant-fireworks > div {opacity:0;}
 .firework .pair {line-height:1.15;}
 .firework-number {width:25%;border-color:#fff4dc80;box-shadow:0 2px 5px #080f23aa;}
+/* Use compositor-friendly layers for the frequent visual effects. */
+.firework-art {filter:none;}
+.firework-visual::before {content:'';position:absolute;inset:8%;border-radius:50%;background:radial-gradient(circle,currentColor 0%,transparent 70%);opacity:.12;pointer-events:none;}
+.firework-visual::after {content:'';position:absolute;inset:35%;background:radial-gradient(circle,#fff9 0%,transparent 70%);border-radius:50%;opacity:.1;pointer-events:none;animation:core-halo 5s ease-in-out infinite alternate;}
+@keyframes core-halo {from{transform:scale(1);opacity:.1}to{transform:scale(1.04);opacity:.3}}
+.firework-core {animation:none;}
+.spark-twinkle {animation-duration:5s;}
+.firework.completed .firework-visual::after {animation:none;opacity:0;}
+.distant-fireworks .firework-art,.distant-fireworks .spark-twinkle,.distant-fireworks .firework-core {animation:none;}
+.crystal-ball i {animation:none;}
+.crystal-ball {position:relative;}
+.crystal-ball::after {content:'';position:absolute;inset:0;border-radius:50%;background:radial-gradient(ellipse at 32% 26%,#ffffff99,transparent 55%);opacity:.45;animation:crystal-reflection var(--crystal-speed,6s) ease-in-out infinite alternate;pointer-events:none;}
+@keyframes crystal-reflection {from{opacity:.25;transform:translateX(-2px)}to{opacity:.65;transform:translateX(2px)}}
+.quality-low .firework-visual::after,.quality-low .crystal-ball::after {animation:none;}
+.quality-off .reveal-sparkles {display:none;}
+@media(prefers-reduced-motion:reduce){.reveal-sparkles {display:none;} }
+/* A static metallic texture with a composited luminous overlay avoids repainting the year on every frame. */
+.year {position:relative;animation:none;}
+.year::after {content:'2027';position:absolute;inset:0;padding-right:.07em;pointer-events:none;background:linear-gradient(170deg,#f8e8ae 0%,#fffaf0 28%,#d4af37 51%,#fff5cd 72%,#8f6729 100%);background-clip:text;-webkit-text-fill-color:transparent;animation:year-lustre var(--year-shimmer,12s) ease-in-out infinite alternate;will-change:opacity;}
+@keyframes year-lustre {from{opacity:.14}to{opacity:.48}}
+.atmosphere,.crystal-ball::after {will-change:opacity;}
+.balloon {will-change:transform;}
+.firework-art {animation:none;}
+.firework-visual {animation:shimmer var(--shimmer,5s) ease-in-out infinite alternate;will-change:opacity,transform;}
+.firework.completed .firework-visual {animation:none;will-change:auto;}
+.firework.burst .firework-visual {animation:scatter 320ms ease-out both;}
+.firework.burst .firework-art {animation:none;}
+.spark-twinkle {animation:none;}
+.firework .spark-twinkle:last-child {opacity:.85;}
+.firework-visual::after {will-change:opacity,transform;}
+.quality-off *, .quality-off *::before,.quality-off *::after {will-change:auto!important;}
+@media(prefers-reduced-motion:reduce){.year::after{opacity:.2;} .balloon,.firework-visual,.atmosphere{will-change:auto;} }
+.firework-visual {animation-delay:var(--spark-phase,0s);animation-duration:var(--spark-cycle,5s);}
+.firework-visual::after {animation-delay:var(--spark-phase,0s);animation-duration:var(--spark-cycle,5s);}
+.firework-art .spark-twinkle {animation:spark-twinkle 5s var(--spark-delay,0s) ease-in-out infinite alternate;}
+.firework-art .spark-twinkle:not(:last-child),.quality-low .spark-twinkle,.firework.completed .spark-twinkle,.distant-fireworks .spark-twinkle {animation:none;}
+.firework-art g > g:not(:nth-child(3)) .spark-twinkle {animation:none;}
