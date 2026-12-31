@@ -73,11 +73,12 @@ export type AnimationQuality = 'off' | 'low' | 'standard' | 'high';
 export const animationQualities: AnimationQuality[] = ['off','low','standard','high'];
 const qualityScale = { off:0, low:.5, standard:1, high:1.5 };
 
-function DistantFireworks() {
-  const positions = [[7,13],[19,22],[76,16],[87,24]];
-  const intervals = positions.map((_,i)=>animation.distantMin+random(i+22)*(animation.distantMax-animation.distantMin));
-  const period = intervals.reduce((sum,n)=>sum+n,0);
-  return <div className="distant-fireworks">{positions.map(([x,y],i)=><div key={i} style={style({left:`${x}%`,top:`${y}%`, '--distant-period':`${period}s`, '--distant-delay':`${-intervals.slice(0,i).reduce((sum,n)=>sum+n,0)}s`})}><Firework seed={i*23+2}/></div>)}</div>;
+function DistantFireworks({ quality, title }: { quality: AnimationQuality; title: boolean }) {
+  const positions = [[3,8],[78,9],[13,35],[85,37],[1,62],[83,65],[22,4],[65,3]];
+  const count = quality === 'high' ? 8 : quality === 'standard' ? 6 : 3;
+  const period = (title ? 3.5 : 5) * count;
+  const colors = ['#f2d17a','#c0c0c0','#a9c8ff','#f5dca0'];
+  return <div className="distant-fireworks ambient-bursts">{positions.slice(0,count).map(([x,y],i)=><div key={i} style={style({left:`${x}%`,top:`${y}%`,color:colors[i%colors.length], '--distant-period':`${period}s`, '--distant-delay':`${-i*period/count}s`, '--burst-size':`${12+random(i+40)*6}vw`, '--burst-opacity':title ? .46 : .30})}><Firework seed={i*23+2}/></div>)}</div>;
 }
 
 function Dust({ count }: { count:number }) {
@@ -88,14 +89,15 @@ function Confetti({ count }: { count:number }) {
   return <div className="confetti">{Array.from({length:count}, (_, i) => <i key={i} style={{left: `${random(i + 12) * 100}%`, animationDelay: `${-i * .8}s`, animationDuration: `${animation.confettiMin + random(i+80)*(animation.confettiMax-animation.confettiMin)}s`}}/>)}</div>;
 }
 
-export function Scene({ clocks = false, balloons = false, quality = 'standard' }: { clocks?: boolean; balloons?: boolean; quality?: AnimationQuality }) {
+export function Scene({ clocks = false, balloons = false, quality = 'standard', ambient = 'none' }: { clocks?: boolean; balloons?: boolean; quality?: AnimationQuality; ambient?: 'none' | 'title' | 'category' }) {
   const scale=qualityScale[quality];
   const dustCount=Math.round((balloons?animation.dust:clocks?animation.categoryDust:animation.questionDust)*scale);
   return <div className="scene" aria-hidden="true" style={style({'--background-cycle':`${animation.backgroundCycle}s`})}>
     <div className="atmosphere"/>
     <div className="hanging-stars">{Array.from({length: 12}, (_, i) => <div key={i} style={style({left: `${i * 9 + 1}%`, '--hang': `${28 + i * 19 % 66}px`, '--star-size': `${10 + i * 7 % 22}px`, '--star-angle':`${animation.starAngle}deg`, animationDelay: `${-i * .43}s`, animationDuration: `${animation.starMin+random(i+44)*(animation.starMax-animation.starMin)}s`})}><Star fill="currentColor"/></div>)}</div>
     <Dust count={dustCount}/>
-    {balloons && <>{scale>=1 && <DistantFireworks/>}<Confetti count={Math.round(animation.confetti*scale)}/><BalloonTower side="left"/><BalloonTower side="right"/></>}
+    {ambient !== 'none' && quality !== 'off' && <DistantFireworks quality={quality} title={ambient === 'title'}/>}
+    {balloons && <><Confetti count={Math.round(animation.confetti*scale)}/><BalloonTower side="left"/><BalloonTower side="right"/></>}
     {clocks && <><div className="side-clock left"><Clock grandfather/></div><div className="side-clock right"><Clock grandfather/></div></>}
   </div>;
 }
