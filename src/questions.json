@@ -1,0 +1,631 @@
+[
+  {
+    "id": "salvador-history-independence",
+    "category": "salvador-history",
+    "difficulty": "easy",
+    "question": {
+      "en": "Which country did El Salvador gain independence from?",
+      "es": "De qué país se independizó El Salvador?"
+    },
+    "answer": {
+      "en": "Spain",
+      "es": "España"
+    },
+    "fact": {
+      "en": "El Salvador joined its Central American neighbors in declaring independence from Spain. These provinces had shared a colonial administration, and their independence inspired an effort to unite the region.",
+      "es": "El Salvador se unió a sus vecinos centroamericanos para declarar su independencia de España. Estas provincias habían compartido una administración colonial, y su independencia impulsó un intento de unir la región."
+    },
+    "sources": [
+      "https://2009-2017.state.gov/outofdate/bgn/elsalvador/177204.htm",
+      "https://www.archivonacional.go.cr/web/educativo/catalogo_exposicion_bicentenario.pdf#page=14"
+    ]
+  },
+  {
+    "id": "salvador-history-coffee",
+    "category": "salvador-history",
+    "difficulty": "moderate",
+    "question": {
+      "en": "Which agricultural product was historically the foundation of El Salvador's export economy?",
+      "es": "Qué producto agrícola fue durante muchos años la base de las exportaciones de El Salvador?"
+    },
+    "answer": {
+      "en": "Coffee",
+      "es": "Café"
+    },
+    "fact": {
+      "en": "Coffee became a central part of the Salvadoran economy in the late nineteenth century. By the early 1950s it accounted for nearly nine-tenths of the country's exports.",
+      "es": "El café se volvió una parte fundamental de la economía salvadoreña a finales del siglo XIX. A principios de los años 50 representaba casi nueve décimas partes de las exportaciones del país."
+    },
+    "sources": [
+      "https://www.oecd.org/en/publications/multi-dimensional-review-of-el-salvador_2f3d5e1f-en/full-report/component-7.html",
+      "https://www.vanderbilt.edu/cgd/wp-content/uploads/sites/157/lapop/multicountry/elsalvador.pdf#page=4"
+    ]
+  },
+  {
+    "id": "salvador-history-peace",
+    "category": "salvador-history",
+    "difficulty": "hard",
+    "question": {
+      "en": "In which decade did the Salvadoran Civil War end?",
+      "es": "En qué década terminó la guerra civil de El Salvador?"
+    },
+    "answer": {
+      "en": "The 1990s",
+      "es": "Los años 90"
+    },
+    "fact": {
+      "en": "The Chapultepec Peace Accords marked the end of the conflict after years of negotiations. The United Nations helped broker an agreement that included a ceasefire and demobilization.",
+      "es": "Los Acuerdos de Paz de Chapultepec marcaron el fin del conflicto después de años de negociaciones. Las Naciones Unidas ayudaron a mediar un acuerdo que incluyó el cese al fuego y la desmovilización."
+    },
+    "sources": [
+      "https://www.oecd.org/en/publications/multi-dimensional-review-of-el-salvador_2f3d5e1f-en/full-report/component-7.html"
+    ]
+  },
+  {
+    "id": "salvador-geography-ocean",
+    "category": "salvador-geography",
+    "difficulty": "easy",
+    "question": {
+      "en": "Which ocean borders El Salvador?",
+      "es": "Qué océano baña las costas de El Salvador?"
+    },
+    "answer": {
+      "en": "Pacific Ocean",
+      "es": "Océano Pacífico"
+    },
+    "fact": {
+      "en": "El Salvador lies along the southern side of the Central American isthmus. Its Pacific coastline meets the volcanic highlands through a narrow coastal plain.",
+      "es": "El Salvador se encuentra en el lado sur del istmo centroamericano. Entre su costa del Pacífico y las tierras altas volcánicas se extiende una estrecha llanura costera."
+    },
+    "sources": [
+      "https://www.snet.gob.sv/informacion/areas/vulcanologia/Documentos/GuidanceFieldTrip_SV_2024.pdf#page=2",
+      "https://www.worldatlas.com/maps/el-salvador",
+      "https://elsalvador.travel/esp/en/volcan-de-santa-ana-ilamatepec/"
+    ]
+  },
+  {
+    "id": "salvador-geography-neighbors",
+    "category": "salvador-geography",
+    "difficulty": "moderate",
+    "question": {
+      "en": "Which two countries share a land border with El Salvador?",
+      "es": "Con cuáles dos países comparte El Salvador una frontera terrestre?"
+    },
+    "answer": {
+      "en": "Guatemala and Honduras",
+      "es": "Guatemala y Honduras"
+    },
+    "fact": {
+      "en": "Guatemala lies to the west, while Honduras borders El Salvador to the north and east. El Salvador also has a maritime boundary with Nicaragua in the Gulf of Fonseca.",
+      "es": "Guatemala queda al oeste, mientras que Honduras limita con El Salvador al norte y al este. El Salvador también comparte una frontera marítima con Nicaragua en el golfo de Fonseca."
+    },
+    "sources": [
+      "https://www.snet.gob.sv/informacion/areas/vulcanologia/Documentos/GuidanceFieldTrip_SV_2024.pdf#page=2"
+    ]
+  },
+  {
+    "id": "salvador-geography-volcano",
+    "category": "salvador-geography",
+    "difficulty": "hard",
+    "question": {
+      "en": "What is the tallest volcano in El Salvador?",
+      "es": "Cuál es el volcán más alto de El Salvador?"
+    },
+    "answer": {
+      "en": "Santa Ana Volcano, also known as Ilamatepec",
+      "es": "Volcán de Santa Ana, también conocido como Ilamatepec"
+    },
+    "fact": {
+      "en": "Ilamatepec rises about 2,381 meters above sea level. El Salvador's highest point overall is Cerro El Pital, a mountain on the border with Honduras.",
+      "es": "El Ilamatepec alcanza unos 2,381 metros sobre el nivel del mar. El punto más alto de todo El Salvador es el cerro El Pital, una montaña en la frontera con Honduras."
+    },
+    "sources": [
+      "https://www.worldatlas.com/maps/el-salvador",
+      "https://elsalvador.travel/esp/en/volcan-de-santa-ana-ilamatepec/"
+    ]
+  },
+  {
+    "id": "salvador-cuisine-curtido",
+    "category": "salvador-cuisine",
+    "difficulty": "easy",
+    "question": {
+      "en": "What is the traditional cabbage side dish served with pupusas called?",
+      "es": "Cómo se llama el acompañamiento de repollo que tradicionalmente se sirve con las pupusas?"
+    },
+    "answer": {
+      "en": "Curtido",
+      "es": "Curtido"
+    },
+    "fact": {
+      "en": "Curtido usually combines shredded cabbage, carrots and onions with vinegar. Its fresh tang contrasts beautifully with the warm pupusa, often accompanied by tomato salsa.",
+      "es": "El curtido suele llevar repollo picado, zanahoria y cebolla con vinagre. Su sabor ácido y fresco combina muy bien con la pupusa calientita, que también suele acompañarse con salsa de tomate."
+    },
+    "sources": [
+      "https://www.osa.gob.sv/wp-content/uploads/2017/01/FOLLETO-IAAC2-pdf.pdf#page=10",
+      "https://elsalvador.travel/preforocimap/gastronomia-salvadorena/"
+    ]
+  },
+  {
+    "id": "salvador-cuisine-revuelta",
+    "category": "salvador-cuisine",
+    "difficulty": "moderate",
+    "question": {
+      "en": "What are the three traditional fillings in a pupusa revuelta?",
+      "es": "Cuáles son los tres ingredientes del relleno tradicional de una pupusa revuelta?"
+    },
+    "answer": {
+      "en": "Cheese, beans and ground pork (chicharrón)",
+      "es": "Queso, frijoles y chicharrón"
+    },
+    "fact": {
+      "en": "Pupusas can be prepared with corn or rice dough. Other beloved fillings include cheese with loroco and beans with cheese, so there is plenty of variety at a pupusería.",
+      "es": "Las pupusas se pueden preparar con masa de maíz o de arroz. Otros rellenos muy queridos son el queso con loroco y los frijoles con queso, así que en una pupusería hay bastante variedad."
+    },
+    "sources": [
+      "https://www.osa.gob.sv/wp-content/uploads/2017/01/FOLLETO-IAAC2-pdf.pdf#page=10"
+    ]
+  },
+  {
+    "id": "salvador-cuisine-shuco",
+    "category": "salvador-cuisine",
+    "difficulty": "hard",
+    "question": {
+      "en": "What traditional Salvadoran hot drink is prepared with fermented corn and often served with alguashte?",
+      "es": "Qué bebida caliente típica de El Salvador se prepara con maíz fermentado y se suele servir con alguashte?"
+    },
+    "answer": {
+      "en": "Atol shuco",
+      "es": "Atol shuco"
+    },
+    "fact": {
+      "en": "Fermentation gives this thick corn drink its distinctive flavor. Alguashte is ground squash seed, an ingredient that adds an earthy flavor to a number of Salvadoran dishes.",
+      "es": "La fermentación le da a esta bebida espesa de maíz su sabor particular. El alguashte se hace con semillas molidas de ayote y aporta un sabor especial a varios platillos salvadoreños."
+    },
+    "sources": [
+      "https://www.osa.gob.sv/wp-content/uploads/2017/01/FOLLETO-IAAC2-pdf.pdf#page=10"
+    ],
+    "alternatives": [
+      {
+        "en": "Atol chuco",
+        "es": "Atol chuco"
+      }
+    ]
+  },
+  {
+    "id": "salvador-slang-cipote",
+    "category": "salvador-slang",
+    "difficulty": "easy",
+    "question": {
+      "en": "What does the word \"cipote\" usually mean when referring to a young person?",
+      "es": "Qué significa la palabra \"cipote\" cuando se habla de un menor?"
+    },
+    "answer": {
+      "en": "Kid or youngster",
+      "es": "Niño o muchacho"
+    },
+    "fact": {
+      "en": "The word is also used in Honduras and Nicaragua, showing how neighboring countries share everyday expressions. In El Salvador, the feminine form is cipota.",
+      "es": "La palabra también se usa en Honduras y Nicaragua, una muestra de las expresiones cotidianas que comparten los países vecinos. En El Salvador, la forma femenina es cipota."
+    },
+    "sources": [
+      "https://www.asale.org/damer/cipote"
+    ]
+  },
+  {
+    "id": "salvador-slang-chunche",
+    "category": "salvador-slang",
+    "difficulty": "moderate",
+    "question": {
+      "en": "If a Salvadoran says \"Pasame ese chunche,\" what are they asking you to do?",
+      "es": "Si un salvadoreño te dice \"Pasame ese chunche\", qué te está pidiendo?"
+    },
+    "answer": {
+      "en": "Hand me that thing",
+      "es": "Pasame ese objeto"
+    },
+    "fact": {
+      "en": "Chunche is a handy everyday word when the name of an object escapes you. It is used in several Central American countries and can refer to a tool, device or other unspecified object.",
+      "es": "Chunche es una palabra muy útil cuando no te acordás del nombre de algún objeto. Se usa en varios países de Centroamérica y puede referirse a una herramienta, un aparato u otra cosa sin especificar."
+    },
+    "sources": [
+      "https://www.asale.org/damer/%20chunche"
+    ]
+  },
+  {
+    "id": "salvador-slang-pisto",
+    "category": "salvador-slang",
+    "difficulty": "hard",
+    "question": {
+      "en": "What does the Salvadoran expression \"Ese es otro pisto\" mean?",
+      "es": "Qué significa la expresión salvadoreña \"Ese es otro pisto\"?"
+    },
+    "answer": {
+      "en": "That's a different matter",
+      "es": "Ese es otro asunto"
+    },
+    "fact": {
+      "en": "Pisto commonly means money in El Salvador and several neighboring countries. This particular expression has a figurative meaning and is useful when a conversation shifts to a separate issue.",
+      "es": "Pisto suele significar dinero en El Salvador y en varios países vecinos. Esta expresión tiene un sentido figurado y se usa cuando la conversación pasa a un asunto distinto."
+    },
+    "sources": [
+      "https://www.asale.org/damer/pisto/"
+    ]
+  },
+  {
+    "id": "christmas-history-candles",
+    "category": "christmas-history",
+    "difficulty": "easy",
+    "question": {
+      "en": "Before electric Christmas lights, what did people traditionally use to illuminate Christmas trees?",
+      "es": "Antes de las luces eléctricas, qué usaban las personas para iluminar los árboles de Navidad?"
+    },
+    "answer": {
+      "en": "Candles",
+      "es": "Velas"
+    },
+    "fact": {
+      "en": "Families sometimes attached small metal holders to tree branches to support real candles. Electric strings of lights eventually made decorating the trees considerably safer.",
+      "es": "Algunas familias colocaban pequeños soportes metálicos en las ramas para sostener velas de verdad. Con el tiempo, las series de luces eléctricas hicieron mucho más seguro decorar los árboles."
+    },
+    "sources": [
+      "https://americanhistory.si.edu/explore/stories/illuminating-thoughts-holidays",
+      "https://www.loc.gov/everyday-mysteries/categories/technology/item/who-invented-electric-christmas-lights/"
+    ]
+  },
+  {
+    "id": "christmas-history-nicholas",
+    "category": "christmas-history",
+    "difficulty": "moderate",
+    "question": {
+      "en": "Which historical saint inspired the character of Santa Claus?",
+      "es": "En qué santo se inspiró el personaje de Santa Claus?"
+    },
+    "answer": {
+      "en": "Saint Nicholas",
+      "es": "San Nicolás"
+    },
+    "fact": {
+      "en": "Saint Nicholas became associated with generosity and gifts for children. Dutch and German traditions about him helped shape the American Santa Claus that became familiar around the world.",
+      "es": "San Nicolás llegó a asociarse con la generosidad y los regalos para los niños. Las tradiciones neerlandesas y alemanas sobre él ayudaron a formar la imagen de Santa Claus que se hizo conocida en todo el mundo."
+    },
+    "sources": [
+      "https://blogs.loc.gov/folklife/2018/12/christmas-cousins-father-christmas-and-santa-claus/"
+    ]
+  },
+  {
+    "id": "christmas-history-card",
+    "category": "christmas-history",
+    "difficulty": "hard",
+    "question": {
+      "en": "In which country was the first commercial Christmas card produced?",
+      "es": "En qué país se creó la primera tarjeta navideña comercial?"
+    },
+    "answer": {
+      "en": "England",
+      "es": "Inglaterra"
+    },
+    "fact": {
+      "en": "English postal reformer Henry Cole promoted the first commercial Christmas greeting card during the Victorian era. The idea grew into a popular industry on both sides of the Atlantic.",
+      "es": "Durante la época victoriana, el reformador del correo inglés Henry Cole impulsó la primera tarjeta navideña comercial. La idea llegó a convertirse en una industria popular a ambos lados del Atlántico."
+    },
+    "sources": [
+      "https://postalmuseum.si.edu/node/1920"
+    ]
+  },
+  {
+    "id": "world-traditions-pinata",
+    "category": "world-traditions",
+    "difficulty": "easy",
+    "question": {
+      "en": "What festive object filled with candy do children traditionally break during Mexican Christmas posadas?",
+      "es": "Qué objeto lleno de dulces suelen quebrar los niños durante las posadas navideñas en México?"
+    },
+    "answer": {
+      "en": "A piñata",
+      "es": "Una piñata"
+    },
+    "fact": {
+      "en": "Traditional Mexican posada piñatas may be shaped like seven-pointed stars. Besides candy, families fill them with seasonal fruits, peanuts and pieces of sugarcane.",
+      "es": "Las piñatas tradicionales de las posadas mexicanas pueden tener forma de estrella de siete picos. Además de dulces, las familias las rellenan con frutas de temporada, maní y trozos de caña de azúcar."
+    },
+    "sources": [
+      "https://www.gob.mx/agricultura/es/articulos/una-posada-no-es-posada-si-falta-la-pinata",
+      "https://folklife.si.edu/magazine/foodways-holidays-las-posadas"
+    ]
+  },
+  {
+    "id": "world-traditions-kings",
+    "category": "world-traditions",
+    "difficulty": "moderate",
+    "question": {
+      "en": "In Spain, who traditionally brings children presents in early January?",
+      "es": "En España, quiénes tradicionalmente les llevan regalos a los niños a principios de enero?"
+    },
+    "answer": {
+      "en": "The Three Wise Men",
+      "es": "Los Reyes Magos"
+    },
+    "fact": {
+      "en": "Many Spanish cities celebrate with elaborate Three Kings parades on the evening before Epiphany. Children then go to sleep anticipating the presents that may appear the following morning.",
+      "es": "Muchas ciudades españolas celebran con grandes desfiles de los Reyes Magos en la víspera de la Epifanía. Después, los niños se van a dormir esperando encontrar regalos a la mañana siguiente."
+    },
+    "sources": [
+      "https://www.spain.info/en/top/christmas-madrid/"
+    ]
+  },
+  {
+    "id": "world-traditions-befana",
+    "category": "world-traditions",
+    "difficulty": "hard",
+    "question": {
+      "en": "In which European country does a witch called La Befana traditionally bring gifts to children?",
+      "es": "En qué país europeo una bruja llamada La Befana tradicionalmente les lleva regalos a los niños?"
+    },
+    "answer": {
+      "en": "Italy",
+      "es": "Italia"
+    },
+    "fact": {
+      "en": "In Italian folklore, La Befana travels on a broom during the night before Epiphany. Children leave stockings for her to fill with sweets or symbolic pieces of coal.",
+      "es": "En la tradición italiana, La Befana viaja en una escoba durante la noche anterior a la Epifanía. Los niños dejan medias para que las llene de dulces o de pedacitos de carbón simbólico."
+    },
+    "sources": [
+      "https://www.italia.it/en/italy/things-to-do/epiphany-in-italy-befana-meaning-and-traditions"
+    ]
+  },
+  {
+    "id": "christmas-media-grinch",
+    "category": "christmas-media",
+    "difficulty": "easy",
+    "question": {
+      "en": "What green Christmas character tries to steal Christmas from an entire town?",
+      "es": "Qué personaje verde intenta robarse la Navidad de todo un pueblo?"
+    },
+    "answer": {
+      "en": "The Grinch",
+      "es": "El Grinch"
+    },
+    "fact": {
+      "en": "Dr. Seuss introduced readers to the Grinch and the residents of Who-ville in his classic picture book. Its story uses an unlikely holiday villain to explore kindness and the meaning of Christmas.",
+      "es": "El Dr. Seuss presentó al Grinch y a los habitantes de Villa Quién en su clásico libro ilustrado. La historia utiliza a un curioso villano navideño para explorar la bondad y el significado de la Navidad."
+    },
+    "sources": [
+      "https://www.drseuss.com/books/how-the-grinch-stole-christmas-9780394800790",
+      "https://www.randomhouse.com/kids/pdf/cd_backlistcatalog_2007.pdf#page=264",
+      "https://www.freeform.com/movies-and-specials/962ff4a4-c559-40b5-9592-236f397a39af"
+    ]
+  },
+  {
+    "id": "christmas-media-mariah",
+    "category": "christmas-media",
+    "difficulty": "moderate",
+    "question": {
+      "en": "Which famous female singer performs the Christmas hit \"All I Want for Christmas Is You\"?",
+      "es": "Qué famosa cantante interpreta la canción navideña \"All I Want for Christmas Is You\"?"
+    },
+    "answer": {
+      "en": "Mariah Carey",
+      "es": "Mariah Carey"
+    },
+    "fact": {
+      "en": "The song was the lead single from Carey's holiday album Merry Christmas, released in the 1990s. It grew into a seasonal favorite and has repeatedly returned to the charts in December.",
+      "es": "La canción fue el primer sencillo del álbum navideño Merry Christmas de Carey, publicado en los años 90. Se convirtió en un clásico de la temporada y ha vuelto repetidamente a las listas de éxitos en diciembre."
+    },
+    "sources": [
+      "https://www.grammy.com/news/mariah-careys-enduring-all-i-want-christmas-you-breaks-three-guinness-world-records/"
+    ]
+  },
+  {
+    "id": "christmas-media-feliciano",
+    "category": "christmas-media",
+    "difficulty": "hard",
+    "question": {
+      "en": "Which Puerto Rican singer wrote and originally recorded the Christmas song \"Feliz Navidad\"?",
+      "es": "Qué cantante puertorriqueño escribió y grabó originalmente la canción \"Feliz Navidad\"?"
+    },
+    "answer": {
+      "en": "José Feliciano",
+      "es": "José Feliciano"
+    },
+    "fact": {
+      "en": "The song uses both Spanish and English, helping it become a favorite far beyond Puerto Rico. The Library of Congress has recognized the recording as part of the United States National Recording Registry.",
+      "es": "La canción combina el español y el inglés, lo que ayudó a que se volviera un clásico más allá de Puerto Rico. La Biblioteca del Congreso reconoció la grabación al incorporarla al Registro Nacional de Grabaciones de Estados Unidos."
+    },
+    "sources": [
+      "https://www.loc.gov/programs/national-recording-preservation-board/recording-registry/descriptions-and-essays/latin-artists-on-the-recording-registry/",
+      "https://www.loc.gov/static/portals/about/documents/gazette/46_Gazette_121120_web.pdf#page=8",
+      "https://www.grammy.com/news/for-the-record-jose-feliciano-feliz-navidad-christmas-classic-50th-anniversary-story-making/"
+    ]
+  },
+  {
+    "id": "latin-music-selena",
+    "category": "latin-music",
+    "difficulty": "easy",
+    "question": {
+      "en": "Which singer was famous for the songs \"Amor Prohibido\" and \"Bidi Bidi Bom Bom\"?",
+      "es": "Qué cantante se hizo famosa por las canciones \"Amor Prohibido\" y \"Bidi Bidi Bom Bom\"?"
+    },
+    "answer": {
+      "en": "Selena Quintanilla",
+      "es": "Selena Quintanilla"
+    },
+    "fact": {
+      "en": "Widely known as the Queen of Tejano Music, Selena blended Mexican-American musical traditions with pop influences. Her hits helped introduce Tejano music to a much wider international audience.",
+      "es": "Conocida como la Reina de la Música Tejana, Selena combinaba tradiciones musicales mexicanoestadounidenses con influencias del pop. Sus éxitos ayudaron a llevar la música tejana a un público internacional mucho más amplio."
+    },
+    "sources": [
+      "https://www.grammy.com/news/selena-forever-remembering-latin-pop-icon-25-years-later/",
+      "https://www.smithsonianmag.com/blogs/national-museum-american-history/2021/10/06/ten-objects-latinx-history/"
+    ]
+  },
+  {
+    "id": "latin-music-celia",
+    "category": "latin-music",
+    "difficulty": "moderate",
+    "question": {
+      "en": "Which Cuban singer was known as the Queen of Salsa?",
+      "es": "Qué cantante cubana era conocida como la Reina de la Salsa?"
+    },
+    "answer": {
+      "en": "Celia Cruz",
+      "es": "Celia Cruz"
+    },
+    "fact": {
+      "en": "Celia Cruz made her joyful cry of \"¡Azúcar!\" famous around the world. Her colorful rumba dresses became part of her stage identity, and one of them is preserved at the Smithsonian.",
+      "es": "Celia Cruz hizo famoso en todo el mundo su alegre grito de \"¡Azúcar!\". Sus coloridos vestidos de rumba se volvieron parte de su identidad artística, y uno de ellos se conserva en el Smithsonian."
+    },
+    "sources": [
+      "https://www.smithsonianmag.com/blogs/national-museum-american-history/2021/10/06/ten-objects-latinx-history/"
+    ]
+  },
+  {
+    "id": "latin-music-bachata",
+    "category": "latin-music",
+    "difficulty": "hard",
+    "question": {
+      "en": "In which Caribbean country did bachata originate?",
+      "es": "En qué país del Caribe se originó la bachata?"
+    },
+    "answer": {
+      "en": "Dominican Republic",
+      "es": "República Dominicana"
+    },
+    "fact": {
+      "en": "Bachata emerged in the Dominican Republic during the 1960s, combining bolero with other Afro-Caribbean musical rhythms. Originally associated with working-class communities, it eventually gained international popularity through artists such as Juan Luis Guerra, Aventura and Romeo Santos.",
+      "es": "La bachata surgió en la República Dominicana en los años 60, combinando el bolero con otros ritmos afrocaribeños. Originalmente asociada con las comunidades trabajadoras, llegó a alcanzar fama internacional gracias a artistas como Juan Luis Guerra, Aventura y Romeo Santos."
+    },
+    "sources": [
+      "https://ich.unesco.org/en/RL/music-and-dance-of-dominican-bachata-01514?RL=01514",
+      "https://dominicanmusicusa.com/genres/bachata/33"
+    ]
+  },
+  {
+    "id": "central-america-tikal",
+    "category": "central-america",
+    "difficulty": "easy",
+    "question": {
+      "en": "Which ancient civilization built the famous pyramids and temples of Tikal in Guatemala?",
+      "es": "Qué civilización antigua construyó las famosas pirámides y templos de Tikal en Guatemala?"
+    },
+    "answer": {
+      "en": "The Maya",
+      "es": "Los mayas"
+    },
+    "fact": {
+      "en": "Tikal was a major Maya city surrounded by the forests of northern Guatemala. Its surviving temples, palaces, plazas and carved inscriptions offer a window into the civilization's history.",
+      "es": "Tikal fue una importante ciudad maya rodeada de los bosques del norte de Guatemala. Sus templos, palacios, plazas e inscripciones talladas nos permiten conocer mejor la historia de esa civilización."
+    },
+    "sources": [
+      "https://whc.unesco.org/en/list/64/"
+    ]
+  },
+  {
+    "id": "central-america-federation",
+    "category": "central-america",
+    "difficulty": "moderate",
+    "question": {
+      "en": "Which five present-day countries originally formed the Federal Republic of Central America?",
+      "es": "Qué cinco países actuales formaban originalmente la República Federal de Centroamérica?"
+    },
+    "answer": {
+      "en": "Guatemala, El Salvador, Honduras, Nicaragua and Costa Rica",
+      "es": "Guatemala, El Salvador, Honduras, Nicaragua y Costa Rica"
+    },
+    "fact": {
+      "en": "During the 1820s, these five countries united to form a single federal republic after gaining independence from Spain. The federation dissolved around 1840, and its members eventually became separate sovereign countries.",
+      "es": "Durante los años 1820, estos cinco países se unieron para formar una sola república federal después de independizarse de España. La federación se disolvió alrededor de 1840 y sus integrantes terminaron convirtiéndose en países soberanos e independientes."
+    },
+    "sources": [
+      "https://history.state.gov//countries/central-american-federation",
+      "https://www.archivonacional.go.cr/web/educativo/catalogo_exposicion_bicentenario.pdf#page=14",
+      "https://iachr.lls.edu/sites/default/files/iachr/Country_Profiles/background_el_salvador.pdf#page=1"
+    ]
+  },
+  {
+    "id": "central-america-belize",
+    "category": "central-america",
+    "difficulty": "hard",
+    "question": {
+      "en": "Which Central American country was formerly known as British Honduras?",
+      "es": "Qué país centroamericano era conocido anteriormente como Honduras Británica?"
+    },
+    "answer": {
+      "en": "Belize",
+      "es": "Belice"
+    },
+    "fact": {
+      "en": "The territory was a British colony and changed its official name to Belize during the 1970s. It later gained independence in the early 1980s.",
+      "es": "El territorio era una colonia británica y cambió su nombre oficial a Belice durante los años 70. Más adelante logró su independencia a principios de los años 80."
+    },
+    "sources": [
+      "https://history.state.gov/countries/belize"
+    ]
+  },
+  {
+    "id": "general-knowledge-elephant",
+    "category": "general-knowledge",
+    "difficulty": "easy",
+    "question": {
+      "en": "What is the largest land animal in the world?",
+      "es": "Cuál es el animal terrestre más grande del mundo?"
+    },
+    "answer": {
+      "en": "African elephant",
+      "es": "Elefante africano"
+    },
+    "fact": {
+      "en": "The African savanna elephant is the largest of the three living elephant species. Adult males can weigh around six metric tons, and their enormous ears help them cool down in hot climates.",
+      "es": "El elefante africano de sabana es el mayor de las tres especies de elefantes que existen actualmente. Los machos adultos pueden pesar unas seis toneladas, y sus enormes orejas les ayudan a refrescarse en climas calurosos."
+    },
+    "sources": [
+      "https://www.wwf.org.uk/learn/fascinating-facts/elephants?ggep_is_embeddable=false",
+      "https://www.naturalhistory.si.edu/sites/default/files/media/file/all-about-animal-adaptations-leveled-readers-11-3-23.pdf#page=100"
+    ],
+    "alternatives": [
+      {
+        "en": "African bush elephant",
+        "es": "Elefante africano de sabana"
+      }
+    ]
+  },
+  {
+    "id": "general-knowledge-mars",
+    "category": "general-knowledge",
+    "difficulty": "moderate",
+    "question": {
+      "en": "Which planet is known as the Red Planet?",
+      "es": "Qué planeta es conocido como el planeta rojo?"
+    },
+    "answer": {
+      "en": "Mars",
+      "es": "Marte"
+    },
+    "fact": {
+      "en": "Iron minerals in the Martian soil react with oxygen and give the surface its rusty reddish appearance. Like Earth, Mars has seasons, although they last longer because its orbit around the Sun takes more time.",
+      "es": "Los minerales de hierro del suelo marciano reaccionan con el oxígeno y le dan a la superficie su aspecto rojizo. Al igual que la Tierra, Marte tiene estaciones, aunque duran más porque tarda más tiempo en dar la vuelta al Sol."
+    },
+    "sources": [
+      "https://science.nasa.gov/mars/facts/"
+    ]
+  },
+  {
+    "id": "general-knowledge-photosynthesis",
+    "category": "general-knowledge",
+    "difficulty": "hard",
+    "question": {
+      "en": "Which gas do plants absorb from the air during photosynthesis?",
+      "es": "Qué gas absorben las plantas del aire durante la fotosíntesis?"
+    },
+    "answer": {
+      "en": "Carbon dioxide (CO₂)",
+      "es": "Dióxido de carbono (CO₂)"
+    },
+    "fact": {
+      "en": "Using energy from sunlight, plants combine carbon dioxide with water to make sugars that support their growth. Oxygen is released during this process, connecting the lives of plants and animals.",
+      "es": "Con la energía de la luz solar, las plantas combinan dióxido de carbono con agua para producir azúcares que les permiten crecer. Durante este proceso liberan oxígeno, lo que conecta la vida de las plantas con la de los animales."
+    },
+    "sources": [
+      "https://ssec.si.edu/node/915"
+    ]
+  }
+]

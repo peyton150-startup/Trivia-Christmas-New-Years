@@ -1,0 +1,5 @@
+services:
+  ci:
+    build: .
+    init: true
+    shm_size: 1gb
