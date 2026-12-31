@@ -146,7 +146,7 @@ export default function App() {
   });
 
   return <div className={`app screen-${screen} quality-${game.quality} ${hidden ? 'is-hidden' : ''}`}>
-    <Scene balloons={['welcome', 'categories', 'completion'].includes(screen)} clocks={screen === 'fireworks'} quality={game.quality} />
+    <Scene balloons={['welcome', 'categories', 'completion'].includes(screen)} clocks={screen === 'fireworks'} quality={game.quality} ambient={screen === 'welcome' || screen === 'completion' ? 'title' : screen === 'categories' || screen === 'fireworks' ? 'category' : 'none'} />
     <header className="topbar">
       <button className="brand" onClick={() => navigate('welcome')} aria-label={label(t('home'))}><Sparkles /><span>New Year’s Trivia</span></button>
       <div className="utilities">

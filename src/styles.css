@@ -382,3 +382,22 @@ kbd { min-width: 46px; padding: 5px; text-align: center; background: #080F23; bo
 .firework-art .spark-twinkle {animation:spark-twinkle 5s var(--spark-delay,0s) ease-in-out infinite alternate;}
 .firework-art .spark-twinkle:not(:last-child),.quality-low .spark-twinkle,.firework.completed .spark-twinkle,.distant-fireworks .spark-twinkle {animation:none;}
 .firework-art g > g:not(:nth-child(3)) .spark-twinkle {animation:none;}
+
+/* Staggered, bounded ambient bursts; decorative only. */
+.ambient-bursts > div {
+  width: clamp(90px, var(--burst-size), 300px);
+  animation-name: ambient-new-year-burst;
+  transform-origin: center;
+}
+@keyframes ambient-new-year-burst {
+  0% { opacity: 0; transform: scale(.25); }
+  2% { opacity: var(--burst-opacity); transform: scale(.75); }
+  9% { opacity: 0; transform: scale(1.25); }
+  100% { opacity: 0; transform: scale(1.25); }
+}
+@media (max-width: 700px) {
+  .ambient-bursts > div { width: clamp(65px, var(--burst-size), 130px); }
+}
+@media (prefers-reduced-motion: reduce) {
+  .ambient-bursts { display: none; }
+}
