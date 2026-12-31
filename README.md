@@ -14,7 +14,7 @@ The installed production app loads entirely from the laptop and works with the n
 ### Run from PowerShell
 
 ```powershell
-Set-Location "C:\Users\nicol\Christmas-Trivia"
+Set-Location "C:\Users\nicol\Christmas-New-Years-Trivia"
 npm.cmd ci --legacy-peer-deps
 npm.cmd run build
 .\Start-Game.cmd
@@ -36,3 +36,5 @@ Run `npm run test` to validate the active bank. Manually review translations and
 - `docker compose run --build --rm ci` performs the same CI in an isolated Linux container.
 
 Visual parameters are in `src/celebration.tsx` (the exported `animation` object) and `src/styles.css` (palette, layout, and CSS keyframes). The finale countdown is ceremonial.
+
+Animation quality is available in Settings. Off, Low, Standard and High adjust passive visual effects while preserving the game.

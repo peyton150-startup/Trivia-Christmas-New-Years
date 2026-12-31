@@ -3,7 +3,7 @@ import type { Bilingual } from './content';
 export const enUS = {
   subtitle: "New Year's Trivia", welcome: 'Celebrate together',
   start: 'Start Game', resume: 'Resume Game', instructions: 'Instructions', fullscreen: 'Fullscreen',
-  exitFullscreen: 'Exit fullscreen', settings: 'Settings', home: 'Home', categories: 'Choose a category',
+  exitFullscreen: 'Exit fullscreen', settings: 'Settings', animationQuality: 'Animation quality', off: 'Off', low: 'Low', standard: 'Standard', high: 'High', home: 'Home', categories: 'Choose a category',
   chooseQuestion: 'Choose a question', completed: 'Completed', available: 'Available', coming: 'Awaiting question',
   progress: 'Questions completed', easy: 'Easy', moderate: 'Moderate', hard: 'Hard', question: 'Question',
   hint: 'Hint', showHint: 'Show Hint', reveal: 'Reveal Answer', back: 'Back', answer: 'Correct Answer', fact: 'Did You Know?', alternatives: 'Also accepted', next: 'Next Question',
@@ -25,7 +25,7 @@ export const enUS = {
 export const esSV: Record<keyof typeof enUS, string> = {
   subtitle: 'Trivia de Año Nuevo', welcome: 'Celebremos en familia',
   start: 'Iniciar juego', resume: 'Continuar juego', instructions: 'Instrucciones', fullscreen: 'Pantalla completa',
-  exitFullscreen: 'Salir de pantalla completa', settings: 'Configuración', home: 'Inicio', categories: 'Elegí una categoría',
+  exitFullscreen: 'Salir de pantalla completa', settings: 'Configuración', animationQuality: 'Calidad de las animaciones', off: 'Desactivadas', low: 'Bajas', standard: 'Estándar', high: 'Altas', home: 'Inicio', categories: 'Elegí una categoría',
   chooseQuestion: 'Elegí una pregunta', completed: 'Completada', available: 'Disponible', coming: 'Pregunta pendiente',
   progress: 'Preguntas completadas', easy: 'Fácil', moderate: 'Intermedio', hard: 'Difícil', question: 'Pregunta',
   hint: 'Pista', showHint: 'Ver pista', reveal: 'Mostrar respuesta', back: 'Volver', answer: 'Respuesta correcta', fact: 'Sabías que?', alternatives: 'También se acepta', next: 'Siguiente pregunta',

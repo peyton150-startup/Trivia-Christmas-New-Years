@@ -3,7 +3,7 @@ import { ArrowLeft, ArrowRight, BookOpen, Check, CircleHelp, Film, Globe2, Landm
 import { categories, questions, totalQuestions, type Bilingual, type Question } from './content';
 import { completeQuestion, initialGame, restoreGame, storageKey, undoQuestion, type Game } from './game';
 import { t, type Message } from './locales';
-import { animation, CelebrationHeader, Firework, Scene } from './celebration';
+import { animation, animationQualities, CelebrationHeader, Firework, Scene, type AnimationQuality } from './celebration';
 
 type Screen = 'welcome' | 'categories' | 'fireworks' | 'question' | 'answer' | 'completion';
 type Dialog = 'instructions' | 'settings' | 'reset' | 'replay' | null;
@@ -44,6 +44,7 @@ export default function App() {
   const [wasCompleted, setWasCompleted] = useState(false);
   const [selecting, setSelecting] = useState<string | null>(null);
   const selectionRef = useRef<number | null>(null);
+  const [hidden, setHidden] = useState(document.hidden);
   const [fullscreen, setFullscreen] = useState(false);
   const [notice, setNotice] = useState<Message | null>(null);
   const category = categories.find(item => item.id === categoryId)!;
@@ -60,6 +61,11 @@ export default function App() {
     const handle = () => setFullscreen(Boolean(document.fullscreenElement));
     document.addEventListener('fullscreenchange', handle);
     return () => document.removeEventListener('fullscreenchange', handle);
+  }, []);
+  useEffect(() => {
+    const update = () => setHidden(document.hidden);
+    document.addEventListener('visibilitychange', update);
+    return () => document.removeEventListener('visibilitychange', update);
   }, []);
   useEffect(() => () => { if (selectionRef.current !== null) window.clearTimeout(selectionRef.current); }, []);
 
@@ -85,7 +91,7 @@ export default function App() {
       setDialog('replay');
     } else if (selectionRef.current === null) {
       setSelecting(question.id);
-      if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) openQuestion(question);
+      if (game.quality === 'off' || window.matchMedia('(prefers-reduced-motion: reduce)').matches) openQuestion(question);
       else selectionRef.current = window.setTimeout(() => openQuestion(question), animation.selection);
     }
   }
@@ -139,8 +145,8 @@ export default function App() {
     return () => window.removeEventListener('keydown', keyboard);
   });
 
-  return <div className={`app screen-${screen}`}>
-    <Scene balloons={['welcome', 'categories', 'completion'].includes(screen)} clocks={screen === 'fireworks'} />
+  return <div className={`app screen-${screen} quality-${game.quality} ${hidden ? 'is-hidden' : ''}`}>
+    <Scene balloons={['welcome', 'categories', 'completion'].includes(screen)} clocks={screen === 'fireworks'} quality={game.quality} />
     <header className="topbar">
       <button className="brand" onClick={() => navigate('welcome')} aria-label={label(t('home'))}><Sparkles /><span>New Year’s Trivia</span></button>
       <div className="utilities">
@@ -151,7 +157,7 @@ export default function App() {
     </header>
     <main className="stage">
       {screen === 'welcome' && <section className="welcome">
-        <CelebrationHeader />
+        <CelebrationHeader quality={game.quality}/>
         <h1 ref={titleRef} tabIndex={-1}><Pair value={t('done')} /></h1>
         <Pair value={t('subtitle')} className="subtitle" />
         <div className="gold-divider" />
@@ -161,7 +167,7 @@ export default function App() {
         </div>
       </section>}
       {screen === 'categories' && <section className="board">
-        <CelebrationHeader />
+        <CelebrationHeader quality={game.quality}/>
         <h1 ref={titleRef} tabIndex={-1}><Pair value={t('categories')} /></h1>
         <div className="progress-row"><Pair value={t('progress')} /><strong>{game.completed.length} / {totalQuestions}</strong><progress aria-label={label(t('progress'))} value={game.completed.length} max={totalQuestions} /></div>
         <div className="category-grid">{categories.map(item => {
@@ -211,14 +217,14 @@ export default function App() {
         </>}
       </section>}
       {screen === 'completion' && <section className="welcome completion">
-        <CelebrationHeader finale/><h1 ref={titleRef} tabIndex={-1}><Pair value={t('done')} /></h1>
+        <CelebrationHeader finale quality={game.quality}/><h1 ref={titleRef} tabIndex={-1}><Pair value={t('done')} /></h1>
         <Pair value={t('doneBody')} className="subtitle" /><div className="actions"><Action message="skipFinale" onClick={openBoard} /><Action message="resetGame" onClick={() => setDialog('reset')} primary /></div>
       </section>}
     </main>
     <footer className="footer"><span className="flag" aria-hidden="true" /><span>El Salvador</span><span className="footer-progress"><strong>{game.completed.length}/{totalQuestions}</strong><Pair value={t('progress')} /></span>{notice && <Pair value={t(notice)} />}</footer>
     {dialog && <Modal title={dialog === 'reset' ? 'resetTitle' : dialog === 'replay' ? 'replayTitle' : dialog} close={() => setDialog(null)}>
       {dialog === 'instructions' && <><p><Pair value={t('instructionsBody')} /></p><h3><Pair value={t('shortcutTitle')} /></h3><div className="shortcuts">{([['Space', 'shortcutSpace'], ['Enter', 'shortcutEnter'], ['Esc', 'shortcutEsc'], ['F', 'shortcutF'], ['B', 'shortcutB']] as const).map(([key, message]) => <div key={key}><kbd>{key}</kbd><Pair value={t(message)} /></div>)}</div><Action message="close" onClick={() => setDialog(null)} primary /></>}
-      {dialog === 'settings' && <div className="actions"><Action message="resetGame" onClick={() => setDialog('reset')} /><Action message="close" onClick={() => setDialog(null)} primary /></div>}
+      {dialog === 'settings' && <div className="settings-fields"><label><Pair value={t('animationQuality')}/><select value={game.quality} onChange={event=>setGame(previous=>({...previous,quality:event.target.value as AnimationQuality}))}>{animationQualities.map(quality=><option key={quality} value={quality}>{label(t(quality))}</option>)}</select></label><div className="actions"><Action message="resetGame" onClick={() => setDialog('reset')} /><Action message="close" onClick={() => setDialog(null)} primary /></div></div>}
       {dialog === 'reset' && <><p><Pair value={t('resetBody')} /></p><div className="actions"><Action message="cancel" onClick={() => setDialog(null)} /><Action message="confirm" onClick={resetGame} primary /></div></>}
       {dialog === 'replay' && <div className="actions"><Action message="cancel" onClick={() => setDialog(null)} /><Action message="replay" onClick={() => { if (replayTarget) openQuestion(replayTarget); setDialog(null); }} primary /></div>}
     </Modal>}

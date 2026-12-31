@@ -35,6 +35,6 @@ describe('game progress', () => {
     expect(restoreGame('corrupt')).toEqual(initialGame);
     const id = questions[0].id;
     expect(restoreGame(JSON.stringify({ completed: [id, id, 'unknown', 'salvador-history-001'], timerEnabled: true, duration: 45, started: true })))
-      .toEqual({ completed: [id], started: true });
+      .toEqual({ completed: [id], started: true, quality: 'standard' });
   });
 });

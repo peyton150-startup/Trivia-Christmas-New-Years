@@ -1,22 +1,33 @@
-import { useEffect, useState, type CSSProperties } from 'react';
+import { memo, useEffect, useState, type CSSProperties } from 'react';
 import { Star } from 'lucide-react';
 
-export const animation = { sparks: 220, radius: 47, trail: 14, glow: 2.8, shimmer: 3.8, confetti: 32, confettiMin: 12, confettiMax: 20, pendulum: 2.2, balloon: 6, balloonMax: 10, starMin: 3, starMax: 6, yearShimmer: 10, crystalShimmer: 6, distantMin: 8, distantMax: 15, countdown: 3, drop: 3000, selection: 320 };
+export const animation = { sparks: 220, radius: 47, trail: 14, glow: 2.8, shimmer: 3.8, confetti: 15, confettiMin: 12, confettiMax: 20, dust: 25, categoryDust: 14, questionDust: 7, dustSize: 3, pendulum: 1, pendulumAngle: 8, balloon: 8, balloonMax: 12, balloonAmplitude: 5, starMin: 5, starMax: 8, starAngle: 4, yearShimmer: 12, crystalShimmer: 6, backgroundCycle: 20, distantMin: 15, distantMax: 25, corePulse: 5, sparkTwinkle: 3.5, countdown: 3, drop: 3000, selection: 320 };
 const style = (values: Record<string, string | number>) => values as CSSProperties;
 const random = (i: number) => ((Math.sin(i * 127.1 + 311.7) * 43758.5453) % 1 + 1) % 1;
 
-export function Firework({ seed = 0 }: { seed?: number }) {
-  return <svg className="firework-art" viewBox="0 0 110 110" aria-hidden="true" style={style({ '--spark-glow': `${animation.glow}px`, '--shimmer': `${animation.shimmer}s` })}>
+export const Firework = memo(function Firework({ seed = 0 }: { seed?: number }) {
+  const layers = Array.from({ length: 5 }, () => ({ trails: '', dots: '', twinkles: '' }));
+  for (let i = 0; i < animation.sparks; i++) {
+    const angle = i * 2.399963 + seed;
+    const radius = 5 + random(i + seed) * animation.radius;
+    const start = Math.max(1, radius - 2 - random(i + 72) * animation.trail);
+    const point = (distance: number) => `${(55 + Math.cos(angle) * distance).toFixed(2)} ${(55 + Math.sin(angle) * distance).toFixed(2)}`;
+    const layer = layers[Math.min(4, Math.floor(5 * (1 - radius / 60) * (.6 + random(i + 99) * .4)))];
+    layer.trails += `M${point(start)}L${point(radius)}`;
+    layer.dots += `M${point(radius)}l.08 0`;
+    if (i % 11 === 0) layer.twinkles += `M${point(radius * .75)}l.08 0`;
+  }
+  return <svg className="firework-art" viewBox="0 0 110 110" aria-hidden="true" style={style({ '--spark-glow': `${animation.glow}px`, '--shimmer': `${animation.shimmer + random(seed+33)*2}s`, '--spark-delay':`${-random(seed+22)*5}s`, '--core-pulse':`${animation.corePulse + random(seed+8)*2}s`, '--spark-twinkle':`${animation.sparkTwinkle}s` })}>
     <g fill="none" stroke="currentColor" strokeLinecap="round">
-      {Array.from({ length: animation.sparks }, (_, i) => {
-        const a = i * 2.399963 + seed, r = 5 + random(i + seed) * animation.radius;
-        const start = Math.max(1, r - 2 - random(i + 72) * animation.trail);
-        const x = (d: number) => 55 + Math.cos(a) * d, y = (d: number) => 55 + Math.sin(a) * d;
-        return <g key={i} opacity={(.65 + random(i + 99) * .35) * (1 - r / 135)}><path d={`M${x(start)} ${y(start)} L${x(r)} ${y(r)}`} strokeWidth={.45 + random(i + 4) * .8}/><circle cx={x(r)} cy={y(r)} r={.4 + random(i + 200) * .5} fill="currentColor" stroke="none"/></g>;
-      })}
-    </g><circle cx="55" cy="55" r="3.8" fill="#fffdf5"/><circle cx="55" cy="55" r="1.5" fill="white"/>
+      {layers.map((layer,index)=><g key={index} opacity={.52 + index*.12}>
+        <path d={layer.trails} strokeWidth={.55+index*.17}/>
+        <path d={layer.dots} strokeWidth={.85+index*.16}/>
+        <path className="spark-twinkle" d={layer.twinkles} strokeWidth={1.15} style={{animationDelay:`${-random(index+seed+14)*4}s`}}/>
+      </g>)}
+    </g>
+    <g className="firework-core"><circle cx="55" cy="55" r="8" fill="currentColor" opacity=".38"/><circle cx="55" cy="55" r="4.6" fill="#fffdf5"/><circle cx="55" cy="55" r="2.2" fill="white"/></g>
   </svg>;
-}
+});
 
 export function Clock({ midnight = false, grandfather = false }: { midnight?: boolean; grandfather?: boolean }) {
   return <div className={`clock ${grandfather ? 'grandfather' : 'midnight-clock'}`} aria-hidden="true">
@@ -27,10 +38,11 @@ export function Clock({ midnight = false, grandfather = false }: { midnight?: bo
       {Array.from({ length: 12 }, (_, i) => { const a = i * Math.PI / 6; return <text key={i} x={50 + Math.sin(a) * 33} y={53 - Math.cos(a) * 33} textAnchor="middle" fill="#f7dfa1" fontSize="8.2" fontFamily="Georgia">{['XII','I','II','III','IV','V','VI','VII','VIII','IX','X','XI'][i]}</text>; })}
       <g className="clock-hand minute" style={{transform:`rotate(${midnight ? 0 : -6}deg)`}}><path d="M50 55V16" stroke="#f2d17a" strokeWidth="2" strokeLinecap="round"/></g>
       <g className="clock-hand hour" style={{transform:`rotate(${midnight ? 0 : -.5}deg)`}}><path d="M50 55V27" stroke="#d4af37" strokeWidth="3" strokeLinecap="round"/></g>
+      {grandfather && <g className="second-hand"><path d="M50 57V13" stroke="#d4af37" strokeWidth=".65"/><circle cx="50" cy="50" r="1.5" fill="#fff4dc"/></g>}
       <circle cx="50" cy="50" r="3" fill="#f2d17a"/>
       <path d="M19 28Q35 8 62 13" fill="none" stroke="#fff7d4" strokeWidth="3" opacity=".11" strokeLinecap="round"/>
     </svg></div>
-    {grandfather && <div className="pendulum-case"><div className="pendulum" style={style({ '--pendulum-speed': `${animation.pendulum}s` })}><i/></div></div>}
+    {grandfather && <div className="pendulum-case"><div className="pendulum" style={style({ '--pendulum-speed': `${animation.pendulum}s`, '--pendulum-angle':`${animation.pendulumAngle}deg` })}><i/></div></div>}
   </div>;
 }
 
@@ -54,27 +66,53 @@ function BalloonTower({ side }: { side: string }) {
     const width = (small ? 25 : 38) + random(i+seed) * 14;
     return { width, left: Math.max(0, Math.min(100-width,(i%3)*25 + (random(i+seed+20)-.5)*25)), bottom: level*8.3 + random(i+seed+90)*7, delay: -random(i+seed+13)*10, duration: animation.balloon + random(i+seed+99)*(animation.balloonMax-animation.balloon) };
   });
-  return <div className={`balloon-tower ${side}`} aria-hidden="true">{balloons.map((b,i) => <i key={i} className={`balloon balloon-${(i+seed)%3} ${i%5===0 ? 'small-balloon' : ''}`} style={style({ left: `${b.left}%`, bottom: `${b.bottom}%`, '--balloon-delay': `${b.delay}s`, '--balloon-speed': `${b.duration}s`, width: `${b.width}%` })}/>)}</div>;
+  return <div className={`balloon-tower ${side}`} aria-hidden="true">{balloons.map((b,i) => <i key={i} className={`balloon balloon-${(i+seed)%3} ${i%5===0 ? 'small-balloon' : ''}`} style={style({ left: `${b.left}%`, bottom: `${b.bottom}%`, '--balloon-delay': `${b.delay}s`, '--balloon-speed': `${b.duration}s`, '--balloon-amplitude':`${animation.balloonAmplitude}px`, width: `${b.width}%` })}/>)}</div>;
 }
+
+export type AnimationQuality = 'off' | 'low' | 'standard' | 'high';
+export const animationQualities: AnimationQuality[] = ['off','low','standard','high'];
+const qualityScale = { off:0, low:.5, standard:1, high:1.5 };
 
 function DistantFireworks() {
   const positions = [[7,13],[19,22],[76,16],[87,24]];
-  return <div className="distant-fireworks">{positions.map(([x,y],i)=><div key={i} style={style({left:`${x}%`,top:`${y}%`, '--distant-period':`${animation.distantMin+random(i+22)*(animation.distantMax-animation.distantMin)}s`, '--distant-delay':`${-random(i+40)*12}s`})}><Firework seed={i*23+2}/></div>)}</div>;
+  const intervals = positions.map((_,i)=>animation.distantMin+random(i+22)*(animation.distantMax-animation.distantMin));
+  const period = intervals.reduce((sum,n)=>sum+n,0);
+  return <div className="distant-fireworks">{positions.map(([x,y],i)=><div key={i} style={style({left:`${x}%`,top:`${y}%`, '--distant-period':`${period}s`, '--distant-delay':`${-intervals.slice(0,i).reduce((sum,n)=>sum+n,0)}s`})}><Firework seed={i*23+2}/></div>)}</div>;
 }
 
-export function Scene({ clocks = false, balloons = false, finale = false }: { clocks?: boolean; balloons?: boolean; finale?: boolean }) {
-  return <div className={`scene ${finale ? 'celebrating' : ''}`} aria-hidden="true"><div className="hanging-stars">{Array.from({length: 12}, (_, i) => <div key={i} style={style({left: `${i * 9 + 1}%`, '--hang': `${28 + i * 19 % 66}px`, '--star-size': `${10 + i * 7 % 22}px`, animationDelay: `${-i * .43}s`, animationDuration: `${animation.starMin+random(i+44)*(animation.starMax-animation.starMin)}s`})}><Star fill="currentColor"/></div>)}</div><div className="confetti">{Array.from({length: animation.confetti}, (_, i) => <i key={i} style={{left: `${random(i + 12) * 100}%`, animationDelay: `${-i * .8}s`, animationDuration: `${animation.confettiMin + random(i+80)*(animation.confettiMax-animation.confettiMin)}s`}}/>)}</div>{balloons && <><DistantFireworks/><BalloonTower side="left"/><BalloonTower side="right"/></>}{clocks && <><div className="side-clock left"><Clock grandfather/></div><div className="side-clock right"><Clock grandfather/></div></>}{finale && <div className="finale-fireworks">{[0,1,2,3,4].map(i => <div key={i} style={{left: `${i * 20}%`, top: `${10 + i * 17 % 50}%`, animationDelay: `${i * .13}s`}}><Firework seed={i * 9}/></div>)}</div>}</div>;
+function Dust({ count }: { count:number }) {
+  return <div className="gold-dust">{Array.from({length:count},(_,i)=><i key={i} style={style({left:`${random(i+82)*100}%`,top:`${random(i+133)*100}%`,width:`${1+random(i+62)*animation.dustSize}px`,animationDelay:`${-random(i+32)*18}s`,animationDuration:`${14+random(i+21)*8}s`})}/>)}</div>;
 }
 
-export function CelebrationHeader({ finale = false }: { finale?: boolean }) {
+function Confetti({ count }: { count:number }) {
+  return <div className="confetti">{Array.from({length:count}, (_, i) => <i key={i} style={{left: `${random(i + 12) * 100}%`, animationDelay: `${-i * .8}s`, animationDuration: `${animation.confettiMin + random(i+80)*(animation.confettiMax-animation.confettiMin)}s`}}/>)}</div>;
+}
+
+export function Scene({ clocks = false, balloons = false, quality = 'standard' }: { clocks?: boolean; balloons?: boolean; quality?: AnimationQuality }) {
+  const scale=qualityScale[quality];
+  const dustCount=Math.round((balloons?animation.dust:clocks?animation.categoryDust:animation.questionDust)*scale);
+  return <div className="scene" aria-hidden="true" style={style({'--background-cycle':`${animation.backgroundCycle}s`})}>
+    <div className="atmosphere"/>
+    <div className="hanging-stars">{Array.from({length: 12}, (_, i) => <div key={i} style={style({left: `${i * 9 + 1}%`, '--hang': `${28 + i * 19 % 66}px`, '--star-size': `${10 + i * 7 % 22}px`, '--star-angle':`${animation.starAngle}deg`, animationDelay: `${-i * .43}s`, animationDuration: `${animation.starMin+random(i+44)*(animation.starMax-animation.starMin)}s`})}><Star fill="currentColor"/></div>)}</div>
+    <Dust count={dustCount}/>
+    {balloons && <>{scale>=1 && <DistantFireworks/>}<Confetti count={Math.round(animation.confetti*scale)}/><BalloonTower side="left"/><BalloonTower side="right"/></>}
+    {clocks && <><div className="side-clock left"><Clock grandfather/></div><div className="side-clock right"><Clock grandfather/></div></>}
+  </div>;
+}
+
+function FinaleEffects({ quality }: {quality:AnimationQuality}) {
+  return <div className="scene celebrating" aria-hidden="true"><Confetti count={Math.round(45*qualityScale[quality])}/><div className="finale-fireworks">{[0,1,2,3,4].map(i => <div key={i} style={{left: `${i * 20}%`, top: `${10 + i * 17 % 50}%`, animationDelay: `${i * .13}s`}}><Firework seed={i * 9}/></div>)}</div></div>;
+}
+
+export function CelebrationHeader({ finale = false, quality = 'standard' }: { finale?: boolean; quality?: AnimationQuality }) {
   const [phase, setPhase] = useState(finale ? 0 : -1);
   useEffect(() => {
     if (!finale) return;
-    if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) { setPhase(5); return; }
+    if (quality === 'off' || window.matchMedia('(prefers-reduced-motion: reduce)').matches) { setPhase(5); return; }
     const timers = Array.from({length: animation.countdown + 1}, (_, i) => window.setTimeout(() => setPhase(i + 1), (i + 1) * 1000));
     timers.push(window.setTimeout(() => setPhase(5), animation.countdown * 1000 + animation.drop));
     return () => timers.forEach(window.clearTimeout);
-  }, [finale]);
+  }, [finale, quality]);
   const finished = phase === 5;
-  return <div className={`celebration-header ${finished ? 'midnight' : ''}`}><Clock midnight={finished}/><div className="year-center"><BallDrop dropping={phase >= animation.countdown} finished={finished}/><div className="year" style={style({'--year-shimmer':`${animation.yearShimmer}s`})}>2027</div>{finale && !finished && <div className="countdown" role="status">{phase < animation.countdown ? animation.countdown - phase : '✦'}</div>}</div><Clock midnight={finished}/>{finished && <Scene finale/>}</div>;
+  return <div className={`celebration-header ${finished ? 'midnight' : ''}`}><Clock midnight={finished}/><div className="year-center"><BallDrop dropping={phase >= animation.countdown} finished={finished}/><div className="year" style={style({'--year-shimmer':`${animation.yearShimmer}s`})}>2027</div>{finale && !finished && <div className="countdown" role="status">{phase < animation.countdown ? animation.countdown - phase : '✦'}</div>}</div><Clock midnight={finished}/>{finished && <FinaleEffects quality={quality}/>}</div>;
 }

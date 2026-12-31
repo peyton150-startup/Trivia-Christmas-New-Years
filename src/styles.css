@@ -302,3 +302,46 @@ kbd { min-width: 46px; padding: 5px; text-align: center; background: #080F23; bo
 .progress-row {font-size:clamp(14px,1.2vw,26px);}
 @media (max-height:800px) and (min-width:701px) { .screen-welcome .year {font-size:clamp(86px,13vw,150px);} .screen-welcome .welcome h1 {font-size:clamp(30px,3.5vw,48px);} .screen-welcome .ball-drop {height:clamp(105px,18vh,155px);} .screen-welcome .subtitle {font-size:clamp(18px,1.8vw,26px);} .screen-welcome .actions {margin-top:4px;} }
 @media (prefers-reduced-motion:reduce) { .distant-fireworks > div {opacity:.12;animation:none!important;} }
+/* Screen-specific procedural animation layers and quality presets. */
+.gold-dust {position:absolute;inset:0;pointer-events:none;}
+.gold-dust i {position:absolute;aspect-ratio:1;border-radius:50%;background:#f2d17a;opacity:.38;box-shadow:0 0 4px #d4af3760;animation:dust-drift linear infinite alternate;}
+@keyframes dust-drift {from{transform:translate(-9px,6px);opacity:.15}to{transform:translate(12px,-14px);opacity:.55}}
+.atmosphere {position:absolute;inset:0;background:radial-gradient(ellipse at 50% 31%,#9c783620 0%,#d4af3708 26%,transparent 60%);animation:atmosphere-breathe var(--background-cycle,20s) ease-in-out infinite alternate;}
+@keyframes atmosphere-breathe {from{opacity:.25}to{opacity:.75}}
+@keyframes distant-burst {0%{opacity:0;transform:scale(.35)} 1.3%{opacity:.22;transform:scale(.82)} 4%,100%{opacity:0;transform:scale(1.3)}}
+@keyframes pendulum {from{transform:rotate(calc(-1 * var(--pendulum-angle,8deg)))}to{transform:rotate(var(--pendulum-angle,8deg))}}
+@keyframes balloon {from{transform:translate(-2px,0) rotate(-2deg)}to{transform:translate(3px,calc(-1 * var(--balloon-amplitude,5px))) rotate(2deg)}}
+@keyframes hang {from{transform:rotate(calc(-1 * var(--star-angle,4deg)));opacity:.65}to{transform:rotate(var(--star-angle,4deg));opacity:1}}
+@keyframes facet-shimmer {from {opacity:.55}to {opacity:1}}
+.grandfather {border-radius:48% 48% 6px 6px / 13% 13% 4px 4px;padding:8%;box-shadow:inset 0 0 0 3px #f6d88d,inset 0 0 0 7px #8f692a,0 8px 18px #0008;}
+.grandfather::before {content:'';position:absolute;inset:5px;border:1px solid #f6d88d99;border-radius:inherit;pointer-events:none;background:repeating-linear-gradient(120deg,transparent 0 23px,#fff1 24px 25px,transparent 26px 42px);}
+.grandfather .clock-face {border:2px ridge #e5c576;border-radius:50%;}
+.pendulum-case {border:4px ridge #d3ac58;box-shadow:inset 0 0 15px #0008;}
+.pendulum-case::after {content:'';position:absolute;inset:0;pointer-events:none;background:linear-gradient(132deg,#fff2 0%,#fff0 22%,#fff0 64%,#fff1 76%,transparent 84%);}
+.pendulum i {background:radial-gradient(circle at 30% 25%,#fff9d2,#e3c162 32%,#aa7b32 68%,#55401e 100%);box-shadow:0 0 6px #f2d17a70;}
+.second-hand {transform-origin:50px 50px;animation:second-hand 60s steps(60,end) infinite;}
+@keyframes second-hand {to {transform:rotate(360deg)}}
+.firework-grid {display:flex;flex-wrap:wrap;justify-content:center;gap:clamp(6px,1vw,16px);}
+.firework {width:clamp(105px,12vw,185px);flex:0 1 auto;}
+.firework-visual {width:min(100%,clamp(95px,14vh,185px));}
+.firework-art {animation-delay:var(--spark-delay,0s);}
+@keyframes shimmer {from{opacity:.82}to{opacity:1}}
+.firework-core {transform-origin:55px 55px;animation:core-pulse var(--core-pulse,5s) var(--spark-delay,0s) ease-in-out infinite alternate;}
+@keyframes core-pulse {from{transform:scale(1);opacity:.83}to{transform:scale(1.04);opacity:1}}
+.spark-twinkle {animation:spark-twinkle var(--spark-twinkle,3.5s) ease-in-out infinite alternate;}
+@keyframes spark-twinkle {from{opacity:.55}to{opacity:1}}
+.firework.completed .firework-core,.firework.completed .spark-twinkle {animation:none;}
+.firework.completed .firework-art {color:#a8afb9;opacity:.42;}
+.firework:hover:not(:disabled) .firework-core,.firework:focus-visible .firework-core {opacity:1;}
+.screen-question .atmosphere,.screen-answer .atmosphere {animation:none;opacity:.28;}
+.screen-question .hanging-stars,.screen-answer .hanging-stars {opacity:.45;}
+.quality-off *, .quality-off *::before,.quality-off *::after {animation:none!important;transition:none!important;}
+.quality-low .spark-twinkle,.quality-low .firework-core,.quality-low .crystal-ball i,.quality-low .atmosphere {animation:none;}
+.app.is-hidden *, .app.is-hidden *::before,.app.is-hidden *::after {animation-play-state:paused!important;}
+@media(max-height:800px) and (min-width:701px) {.firework {width:clamp(100px,11vw,145px);padding:3px;} .firework-visual{width:min(100%,92px);} .firework-grid{gap:5px;}}
+@media(max-width:700px){.firework{width:clamp(95px,28vw,140px);} .firework-visual{width:100px;} .hanging-stars{display:none;}}
+@media(prefers-reduced-motion:reduce){.atmosphere{opacity:.6;} .distant-fireworks > div{opacity:.1;} }
+/* Keep all clocks and particles paused when the page is hidden. */
+.quality-off .distant-fireworks > div {opacity:0;}
+.firework .pair {line-height:1.15;}
+.firework-number {width:25%;border-color:#fff4dc80;box-shadow:0 2px 5px #080f23aa;}

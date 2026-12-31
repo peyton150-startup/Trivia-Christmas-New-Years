@@ -39,6 +39,9 @@ test('bilingual game flow, reveal, undo, persistence and reset', async ({ page }
   await expect(page.getByRole('dialog')).toBeVisible();
   await page.getByRole('button', { name: 'Cancel Cancelar' }).click();
   await page.getByRole('button', { name: 'Settings Configuración' }).click();
+  await page.locator('select').selectOption('off');
+  await expect(page.locator('.app')).toHaveClass(/quality-off/);
+  await page.locator('select').selectOption('standard');
   await page.getByRole('button', { name: 'Start a new game Iniciar un nuevo juego' }).click();
   await page.getByRole('button', { name: 'Confirm Confirmar' }).click();
   await expect(page.locator('.progress-row')).toContainText(`0 / ${questions.length}`);
