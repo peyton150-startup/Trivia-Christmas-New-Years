@@ -76,7 +76,7 @@ const qualityScale = { off:0, low:.5, standard:1, high:1.5 };
 function DistantFireworks({ quality, title }: { quality: AnimationQuality; title: boolean }) {
   const positions = [[3,8],[78,9],[13,35],[85,37],[1,62],[83,65],[22,4],[65,3]];
   const count = quality === 'high' ? 8 : quality === 'standard' ? 6 : 3;
-  const period = (title ? 3.5 : 5) * count;
+  const period = (title ? 2 : 3.5) * count;
   const colors = ['#f2d17a','#c0c0c0','#a9c8ff','#f5dca0'];
   return <div className="distant-fireworks ambient-bursts">{positions.slice(0,count).map(([x,y],i)=><div key={i} style={style({left:`${x}%`,top:`${y}%`,color:colors[i%colors.length], '--distant-period':`${period}s`, '--distant-delay':`${-i*period/count}s`, '--burst-size':`${12+random(i+40)*6}vw`, '--burst-opacity':title ? .46 : .30})}><Firework seed={i*23+2}/></div>)}</div>;
 }
