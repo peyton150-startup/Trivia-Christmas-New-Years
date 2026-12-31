@@ -1,631 +1,1450 @@
 [
   {
-    "id": "salvador-history-independence",
-    "category": "salvador-history",
-    "difficulty": "easy",
-    "question": {
-      "en": "Which country did El Salvador gain independence from?",
-      "es": "De qué país se independizó El Salvador?"
-    },
-    "answer": {
-      "en": "Spain",
-      "es": "España"
-    },
-    "fact": {
-      "en": "El Salvador joined its Central American neighbors in declaring independence from Spain. These provinces had shared a colonial administration, and their independence inspired an effort to unite the region.",
-      "es": "El Salvador se unió a sus vecinos centroamericanos para declarar su independencia de España. Estas provincias habían compartido una administración colonial, y su independencia impulsó un intento de unir la región."
-    },
-    "sources": [
-      "https://2009-2017.state.gov/outofdate/bgn/elsalvador/177204.htm",
-      "https://www.archivonacional.go.cr/web/educativo/catalogo_exposicion_bicentenario.pdf#page=14"
-    ]
-  },
-  {
-    "id": "salvador-history-coffee",
-    "category": "salvador-history",
+    "id": "usu_history_001",
+    "category": "usu_history",
     "difficulty": "moderate",
     "question": {
-      "en": "Which agricultural product was historically the foundation of El Salvador's export economy?",
-      "es": "Qué producto agrícola fue durante muchos años la base de las exportaciones de El Salvador?"
+      "en": "What does the name Usulután mean?",
+      "es": "Qué significa el nombre Usulután?"
     },
     "answer": {
-      "en": "Coffee",
-      "es": "Café"
+      "en": "City of the ocelots.",
+      "es": "Ciudad de los ocelotes."
     },
     "fact": {
-      "en": "Coffee became a central part of the Salvadoran economy in the late nineteenth century. By the early 1950s it accounted for nearly nine-tenths of the country's exports.",
-      "es": "El café se volvió una parte fundamental de la economía salvadoreña a finales del siglo XIX. A principios de los años 50 representaba casi nueve décimas partes de las exportaciones del país."
+      "en": "The name Usulután has Indigenous roots associated with the Náhuat language. Its traditional interpretation reflects the importance of native wildlife in the region.",
+      "es": "El nombre Usulután tiene raíces indígenas relacionadas con el idioma náhuat. Su significado tradicional refleja la importancia de los animales silvestres de la región."
     },
     "sources": [
-      "https://www.oecd.org/en/publications/multi-dimensional-review-of-el-salvador_2f3d5e1f-en/full-report/component-7.html",
-      "https://www.vanderbilt.edu/cgd/wp-content/uploads/sites/157/lapop/multicountry/elsalvador.pdf#page=4"
-    ]
+      "https://www.transparencia.gob.sv/institutions/alc-usulutan/documents/180944/download#page=4"
+    ],
+    "hint": {
+      "en": "Think of an animal native to the region.",
+      "es": "Pensá en un animal originario de la región."
+    }
   },
   {
-    "id": "salvador-history-peace",
-    "category": "salvador-history",
+    "id": "usu_history_002",
+    "category": "usu_history",
     "difficulty": "hard",
     "question": {
-      "en": "In which decade did the Salvadoran Civil War end?",
-      "es": "En qué década terminó la guerra civil de El Salvador?"
+      "en": "Which Indigenous people originally inhabited the region of Usulután?",
+      "es": "Qué pueblo indígena habitaba originalmente la región de Usulután?"
     },
     "answer": {
-      "en": "The 1990s",
-      "es": "Los años 90"
+      "en": "The Lenca.",
+      "es": "Los lencas."
     },
     "fact": {
-      "en": "The Chapultepec Peace Accords marked the end of the conflict after years of negotiations. The United Nations helped broker an agreement that included a ceasefire and demobilization.",
-      "es": "Los Acuerdos de Paz de Chapultepec marcaron el fin del conflicto después de años de negociaciones. Las Naciones Unidas ayudaron a mediar un acuerdo que incluyó el cese al fuego y la desmovilización."
+      "en": "The Lenca inhabited parts of eastern El Salvador and Honduras before European colonization. Their communities developed agricultural traditions and cultural practices that form part of Central America's Indigenous heritage.",
+      "es": "Los lencas habitaban partes del oriente de El Salvador y Honduras antes de la colonización europea. Sus comunidades desarrollaron tradiciones agrícolas y culturales que forman parte de la herencia indígena de Centroamérica."
     },
     "sources": [
-      "https://www.oecd.org/en/publications/multi-dimensional-review-of-el-salvador_2f3d5e1f-en/full-report/component-7.html"
-    ]
+      "https://www.transparencia.gob.sv/institutions/alc-usulutan/documents/180944/download#page=4"
+    ],
+    "hint": {
+      "en": "This community also had a strong presence in neighboring Honduras.",
+      "es": "Este pueblo también tenía una fuerte presencia en la vecina Honduras."
+    }
   },
   {
-    "id": "salvador-geography-ocean",
-    "category": "salvador-geography",
+    "id": "usu_history_003",
+    "category": "usu_history",
+    "difficulty": "hard",
+    "question": {
+      "en": "Which Indigenous people expanded into the Usulután region before the arrival of the Spanish?",
+      "es": "Qué pueblo indígena se expandió hacia la región de Usulután antes de la llegada de los españoles?"
+    },
+    "answer": {
+      "en": "The Pipil people.",
+      "es": "Los pipiles."
+    },
+    "fact": {
+      "en": "The Pipil people spoke Náhuat and established communities throughout parts of El Salvador. Their influence can still be recognized in numerous Salvadoran place names.",
+      "es": "Los pipiles hablaban náhuat y establecieron comunidades en distintas partes de El Salvador. Su influencia todavía se puede reconocer en muchos nombres de lugares salvadoreños."
+    },
+    "sources": [
+      "https://www.transparencia.gob.sv/institutions/alc-usulutan/documents/180944/download#page=4"
+    ],
+    "hint": {
+      "en": "Their language survives in Salvadoran place names.",
+      "es": "Su idioma sobrevive en los nombres de lugares salvadoreños."
+    }
+  },
+  {
+    "id": "usu_history_004",
+    "category": "usu_history",
+    "difficulty": "hard",
+    "question": {
+      "en": "In which decade did Usulután officially receive the title of city?",
+      "es": "En qué década recibió Usulután oficialmente el título de ciudad?"
+    },
+    "answer": {
+      "en": "The 1860s.",
+      "es": "Los años 1860."
+    },
+    "fact": {
+      "en": "Usulután received the title of city in 1860 as its population and regional importance increased. It subsequently became an important administrative and commercial center in eastern El Salvador.",
+      "es": "Usulután recibió el título de ciudad en 1860 conforme aumentaban su población e importancia regional. Con el tiempo se convirtió en un importante centro administrativo y comercial del oriente de El Salvador."
+    },
+    "sources": [
+      "https://oldri.ues.edu.sv/id/eprint/18122/1/50105190.pdf#page=182",
+      "https://biblioteca.utec.edu.sv/siab/virtual/tesis/83513.pdf#page=30"
+    ],
+    "hint": {
+      "en": "It happened during the same decade that the department was created.",
+      "es": "Ocurrió durante la misma década en que se creó el departamento."
+    }
+  },
+  {
+    "id": "usu_history_005",
+    "category": "usu_history",
+    "difficulty": "hard",
+    "question": {
+      "en": "During which century was the department of Usulután established?",
+      "es": "Durante qué siglo se creó el departamento de Usulután?"
+    },
+    "answer": {
+      "en": "The 19th century.",
+      "es": "El siglo XIX."
+    },
+    "fact": {
+      "en": "The department of Usulután was established in 1865. Its creation formed part of the administrative development of El Salvador following independence.",
+      "es": "El departamento de Usulután fue creado en 1865. Su creación formó parte del desarrollo administrativo de El Salvador después de la independencia."
+    },
+    "sources": [
+      "https://www.transparencia.gob.sv/institutions/alc-usulutan/documents/180944/download#page=4",
+      "https://asamblea.gob.sv/sites/default/files/2021-10/Anuario2015-2016_tomo_II.pdf#page=149"
+    ],
+    "hint": {
+      "en": "Think of the decades following Central American independence.",
+      "es": "Pensá en las décadas posteriores a la independencia de Centroamérica."
+    }
+  },
+  {
+    "id": "usu_history_006",
+    "category": "usu_history",
+    "difficulty": "hard",
+    "question": {
+      "en": "Which Salvadoran president was in office when the department of Usulután was established?",
+      "es": "Qué presidente salvadoreño estaba en el poder cuando se creó el departamento de Usulután?"
+    },
+    "answer": {
+      "en": "Francisco Dueñas.",
+      "es": "Francisco Dueñas."
+    },
+    "fact": {
+      "en": "Francisco Dueñas served as president of El Salvador during several periods in the 19th century. The department of Usulután was established during one of his administrations.",
+      "es": "Francisco Dueñas fue presidente de El Salvador durante varios períodos del siglo XIX. El departamento de Usulután fue creado durante uno de sus gobiernos."
+    },
+    "sources": [
+      "https://www.transparencia.gob.sv/institutions/alc-usulutan/documents/180944/download#page=4",
+      "https://asamblea.gob.sv/sites/default/files/2021-10/Anuario2015-2016_tomo_II.pdf#page=149"
+    ],
+    "hint": {
+      "en": "He held the presidency during several periods of the same century.",
+      "es": "Ejerció la presidencia durante varios períodos de ese mismo siglo."
+    }
+  },
+  {
+    "id": "usu_history_007",
+    "category": "usu_history",
+    "difficulty": "hard",
+    "question": {
+      "en": "Which historical figure from Usulután participated in the early Salvadoran independence movements?",
+      "es": "Qué personaje histórico de Usulután participó en los primeros movimientos independentistas de El Salvador?"
+    },
+    "answer": {
+      "en": "Gregorio Melara.",
+      "es": "Gregorio Melara."
+    },
+    "fact": {
+      "en": "Gregorio Melara is remembered in local historical accounts for his involvement in early independence movements. These movements formed part of the broader process that eventually led to Central American independence from Spain.",
+      "es": "Gregorio Melara es recordado en relatos históricos locales por su participación en los primeros movimientos independentistas. Estos movimientos formaron parte del proceso que finalmente llevó a la independencia de Centroamérica de España."
+    },
+    "sources": [
+      "https://usulutan.gob.sv/2014/09/29/usulutan-rindio-tributo-a-procer-usuluteco/",
+      "https://repositorio.utec.edu.sv/server/api/core/bitstreams/394a1b97-6fa1-47ec-b753-228f3c9e9d86/content#page=198"
+    ],
+    "hint": {
+      "en": "A monument in the city's municipal park honors this local independence leader.",
+      "es": "Un monumento en el parque municipal de la ciudad honra a este líder independentista local."
+    }
+  },
+  {
+    "id": "usu_history_008",
+    "category": "usu_history",
+    "difficulty": "hard",
+    "question": {
+      "en": "Before becoming its own department, Usulután belonged to which department?",
+      "es": "Antes de convertirse en un departamento independiente, a qué departamento pertenecía Usulután?"
+    },
+    "answer": {
+      "en": "San Miguel.",
+      "es": "San Miguel."
+    },
+    "fact": {
+      "en": "Usulután was previously administered as part of San Miguel. Its establishment as a separate department reflected the changing administrative organization of eastern El Salvador.",
+      "es": "Anteriormente, Usulután era administrado como parte de San Miguel. Su creación como departamento separado reflejó los cambios en la organización administrativa del oriente de El Salvador."
+    },
+    "sources": [
+      "https://asamblea.gob.sv/sites/default/files/2021-10/Anuario2015-2016_tomo_II.pdf#page=149",
+      "https://biblioteca.utec.edu.sv/siab/virtual/tesis/83513.pdf#page=30"
+    ],
+    "hint": {
+      "en": "Think of a neighboring department to the east.",
+      "es": "Pensá en un departamento vecino hacia el este."
+    }
+  },
+  {
+    "id": "usu_history_009",
+    "category": "usu_history",
     "difficulty": "easy",
     "question": {
-      "en": "Which ocean borders El Salvador?",
-      "es": "Qué océano baña las costas de El Salvador?"
+      "en": "Did Usulután exist before the arrival of the Spanish?",
+      "es": "Existía Usulután antes de la llegada de los españoles?"
     },
     "answer": {
-      "en": "Pacific Ocean",
-      "es": "Océano Pacífico"
+      "en": "Yes.",
+      "es": "Sí."
     },
     "fact": {
-      "en": "El Salvador lies along the southern side of the Central American isthmus. Its Pacific coastline meets the volcanic highlands through a narrow coastal plain.",
-      "es": "El Salvador se encuentra en el lado sur del istmo centroamericano. Entre su costa del Pacífico y las tierras altas volcánicas se extiende una estrecha llanura costera."
+      "en": "Indigenous communities inhabited the region long before European colonization. The area's Indigenous history remains an important part of its cultural identity.",
+      "es": "Las comunidades indígenas habitaban la región mucho antes de la colonización europea. La historia indígena de la zona sigue siendo una parte importante de su identidad cultural."
     },
     "sources": [
-      "https://www.snet.gob.sv/informacion/areas/vulcanologia/Documentos/GuidanceFieldTrip_SV_2024.pdf#page=2",
-      "https://www.worldatlas.com/maps/el-salvador",
-      "https://elsalvador.travel/esp/en/volcan-de-santa-ana-ilamatepec/"
-    ]
+      "https://www.transparencia.gob.sv/institutions/alc-usulutan/documents/180944/download#page=4"
+    ],
+    "hint": {
+      "en": "Its name has roots in an Indigenous language.",
+      "es": "Su nombre tiene raíces en un idioma indígena."
+    }
   },
   {
-    "id": "salvador-geography-neighbors",
-    "category": "salvador-geography",
+    "id": "usu_history_010",
+    "category": "usu_history",
     "difficulty": "moderate",
     "question": {
-      "en": "Which two countries share a land border with El Salvador?",
-      "es": "Con cuáles dos países comparte El Salvador una frontera terrestre?"
+      "en": "Did Usulután receive its official city title before or after El Salvador gained independence from Spain?",
+      "es": "Usulután recibió oficialmente el título de ciudad antes o después de que El Salvador se independizara de España?"
     },
     "answer": {
-      "en": "Guatemala and Honduras",
-      "es": "Guatemala y Honduras"
+      "en": "After independence.",
+      "es": "Después de la independencia."
     },
     "fact": {
-      "en": "Guatemala lies to the west, while Honduras borders El Salvador to the north and east. El Salvador also has a maritime boundary with Nicaragua in the Gulf of Fonseca.",
-      "es": "Guatemala queda al oeste, mientras que Honduras limita con El Salvador al norte y al este. El Salvador también comparte una frontera marítima con Nicaragua en el golfo de Fonseca."
+      "en": "Central America declared independence from Spain in 1821. Usulután received its official city title several decades later, in 1860.",
+      "es": "Centroamérica declaró su independencia de España en 1821. Usulután recibió oficialmente el título de ciudad varias décadas después, en 1860."
     },
     "sources": [
-      "https://www.snet.gob.sv/informacion/areas/vulcanologia/Documentos/GuidanceFieldTrip_SV_2024.pdf#page=2"
+      "https://oldri.ues.edu.sv/id/eprint/18122/1/50105190.pdf#page=182",
+      "https://biblioteca.utec.edu.sv/siab/virtual/tesis/83513.pdf#page=30"
+    ],
+    "hint": {
+      "en": "Compare the year 1821 with the period when new departments were organized.",
+      "es": "Compará el año 1821 con la época en que se organizaron nuevos departamentos."
+    }
+  },
+  {
+    "id": "usu_geography_001",
+    "category": "usu_geography",
+    "difficulty": "easy",
+    "question": {
+      "en": "In which part of El Salvador is Usulután located?",
+      "es": "En qué parte de El Salvador queda Usulután?"
+    },
+    "answer": {
+      "en": "Eastern El Salvador.",
+      "es": "La zona oriental de El Salvador."
+    },
+    "fact": {
+      "en": "Usulután is one of the departments that make up eastern El Salvador. The region includes agricultural plains, mountains, volcanoes and coastal ecosystems.",
+      "es": "Usulután es uno de los departamentos que conforman la zona oriental de El Salvador. La región cuenta con llanuras agrícolas, montañas, volcanes y ecosistemas costeros."
+    },
+    "sources": [
+      "https://www.embajadaelsalvador.org/pages/departamentos/zona-oriental/usulutan.php",
+      "https://www.transparencia.gob.sv/institutions/alc-usulutan/documents/180944/download#page=4"
+    ],
+    "hint": {
+      "en": "Think of the region near San Miguel and La Unión.",
+      "es": "Pensá en la zona cercana a San Miguel y La Unión."
+    }
+  },
+  {
+    "id": "usu_geography_002",
+    "category": "usu_geography",
+    "difficulty": "easy",
+    "question": {
+      "en": "Which ocean borders the department of Usulután?",
+      "es": "Qué océano baña las costas del departamento de Usulután?"
+    },
+    "answer": {
+      "en": "The Pacific Ocean.",
+      "es": "El océano Pacífico."
+    },
+    "fact": {
+      "en": "Usulután has an extensive Pacific coastal area that supports fishing and tourism. Its coastline also contains important mangrove forests and wildlife habitats.",
+      "es": "Usulután cuenta con una extensa zona costera del Pacífico que favorece la pesca y el turismo. Sus costas también albergan importantes manglares y hábitats de animales silvestres."
+    },
+    "sources": [
+      "https://rsis.ramsar.org/sites/default/files/rsiswp_search/exports/Ramsar-Sites-annotated-summary-El-Salvador.pdf#page=3",
+      "https://www.municipiosdeelsalvador.com/usulutan"
+    ],
+    "hint": {
+      "en": "It is the same ocean that borders California.",
+      "es": "Es el mismo océano que baña las costas de California."
+    }
+  },
+  {
+    "id": "usu_geography_003",
+    "category": "usu_geography",
+    "difficulty": "easy",
+    "question": {
+      "en": "What is the departmental capital of Usulután?",
+      "es": "Cuál es la cabecera departamental de Usulután?"
+    },
+    "answer": {
+      "en": "The city of Usulután.",
+      "es": "La ciudad de Usulután."
+    },
+    "fact": {
+      "en": "The city shares its name with the department and serves as an important regional commercial center. People from surrounding communities visit it for shopping, services and administrative activities.",
+      "es": "La ciudad comparte su nombre con el departamento y funciona como un importante centro comercial de la región. Muchas personas de las comunidades cercanas llegan para hacer compras, realizar trámites y acceder a distintos servicios."
+    },
+    "sources": [
+      "https://www.transparencia.gob.sv/institutions/alc-usulutan/documents/180944/download#page=4",
+      "https://www.embajadaelsalvador.org/pages/departamentos/zona-oriental/usulutan.php"
+    ],
+    "hint": {
+      "en": "It is an important commercial center serving many surrounding towns.",
+      "es": "Es un importante centro comercial que sirve a muchos pueblos vecinos."
+    }
+  },
+  {
+    "id": "usu_geography_004",
+    "category": "usu_geography",
+    "difficulty": "moderate",
+    "question": {
+      "en": "What famous bay is located along the coast of Usulután?",
+      "es": "Qué famosa bahía queda en la costa de Usulután?"
+    },
+    "answer": {
+      "en": "Jiquilisco Bay.",
+      "es": "Bahía de Jiquilisco."
+    },
+    "fact": {
+      "en": "Jiquilisco Bay contains extensive mangrove forests, islands and waterways. It provides important habitat for sea turtles, birds and numerous marine species.",
+      "es": "La bahía de Jiquilisco cuenta con extensos manglares, islas y canales de agua. Es un hábitat importante para tortugas marinas, aves y numerosas especies marinas."
+    },
+    "sources": [
+      "https://rsis.ramsar.org/sites/default/files/rsiswp_search/exports/Ramsar-Sites-annotated-summary-El-Salvador.pdf#page=3"
+    ],
+    "hint": {
+      "en": "It is known for its mangroves and sea turtles.",
+      "es": "Es conocida por sus manglares y tortugas marinas."
+    }
+  },
+  {
+    "id": "usu_geography_005",
+    "category": "usu_geography",
+    "difficulty": "hard",
+    "question": {
+      "en": "Inside the crater of which volcano is the Laguna de Alegría located?",
+      "es": "Dentro del cráter de qué volcán queda la Laguna de Alegría?"
+    },
+    "answer": {
+      "en": "Tecapa Volcano.",
+      "es": "Volcán Tecapa."
+    },
+    "fact": {
+      "en": "Laguna de Alegría is a volcanic crater lake known for its distinctive greenish water. Its color is influenced by minerals and chemical conditions associated with volcanic activity.",
+      "es": "La Laguna de Alegría es una laguna de origen volcánico conocida por su característico color verdoso. Su color está relacionado con los minerales y las condiciones químicas propias de la actividad volcánica."
+    },
+    "sources": [
+      "https://elsalvador.travel/preforocimap/volcanes-mar-contrastes/"
+    ],
+    "hint": {
+      "en": "The volcano is part of the mountainous area around Alegría and Berlín.",
+      "es": "El volcán forma parte de la zona montañosa cercana a Alegría y Berlín."
+    }
+  },
+  {
+    "id": "usu_geography_006",
+    "category": "usu_geography",
+    "difficulty": "moderate",
+    "question": {
+      "en": "Approximately how far is the city of Usulután from San Salvador by road?",
+      "es": "Aproximadamente a qué distancia queda la ciudad de Usulután de San Salvador por carretera?"
+    },
+    "answer": {
+      "en": "Approximately 110 kilometers, or 68 miles.",
+      "es": "Aproximadamente 110 kilómetros, o 68 millas."
+    },
+    "fact": {
+      "en": "The journey connects the country's capital with an important city in eastern El Salvador. The exact distance and travel time depend on the route and traffic conditions.",
+      "es": "El recorrido conecta la capital del país con una importante ciudad de la zona oriental. La distancia exacta y el tiempo de viaje dependen de la ruta y del tráfico."
+    },
+    "sources": [
+      "https://oldri.ues.edu.sv/id/eprint/18122/1/50105190.pdf#page=182",
+      "https://www.cortedecuentas.gob.sv/phocadownload/1711392269.pdf#page=26"
+    ],
+    "alternatives": [
+      {
+        "en": "Reasonable approximate answers",
+        "es": "Respuestas aproximadas razonables"
+      },
+      {
+        "en": "112 kilometers (about 70 miles), reported for the CA-2 route.",
+        "es": "112 kilómetros (unas 70 millas), según la ruta CA-2."
+      }
+    ],
+    "hint": {
+      "en": "The drive is longer than 80 kilometers but shorter than 150.",
+      "es": "El recorrido supera los 80 kilómetros, pero es menor de 150."
+    }
+  },
+  {
+    "id": "usu_geography_007",
+    "category": "usu_geography",
+    "difficulty": "moderate",
+    "question": {
+      "en": "Is there a locality called Berlín in the department of Usulután?",
+      "es": "Existe un lugar llamado Berlín en el departamento de Usulután?"
+    },
+    "answer": {
+      "en": "Yes.",
+      "es": "Sí."
+    },
+    "fact": {
+      "en": "Berlín is a Salvadoran locality situated in the mountainous part of Usulután. It is known for its coffee-growing surroundings and relatively cool climate.",
+      "es": "Berlín es una localidad salvadoreña ubicada en la zona montañosa de Usulután. Es conocida por sus alrededores cafetaleros y su clima relativamente fresco."
+    },
+    "sources": [
+      "https://elsalvador.travel/article/berlin-un-destino-con-una-innovadora-experiencia-bitcoin/"
+    ],
+    "hint": {
+      "en": "Think of names that Salvadoran towns share with European cities.",
+      "es": "Pensá en nombres que algunos pueblos salvadoreños comparten con ciudades europeas."
+    }
+  },
+  {
+    "id": "usu_geography_008",
+    "category": "usu_geography",
+    "difficulty": "moderate",
+    "question": {
+      "en": "Is there a locality called California in the department of Usulután?",
+      "es": "Existe un lugar llamado California en el departamento de Usulután?"
+    },
+    "answer": {
+      "en": "Yes.",
+      "es": "Sí."
+    },
+    "fact": {
+      "en": "California is a locality in Usulután that shares its name with the famous American state. It is one of several Salvadoran places with names that may sound familiar to people living abroad.",
+      "es": "California es una localidad de Usulután que comparte su nombre con el famoso estado estadounidense. Es uno de varios lugares salvadoreños cuyos nombres pueden resultar familiares para quienes viven en el extranjero."
+    },
+    "sources": [
+      "https://www.transparenciafiscal.gob.sv/downloads/pdf/700-DGII-MN-2026-010.pdf#page=13",
+      "https://onec.bcr.gob.sv/observatorio.genero/docs/MAPAS_2016_2017_LEIV.pdf#page=83"
+    ],
+    "hint": {
+      "en": "Several Salvadoran towns have names familiar to people in the United States.",
+      "es": "Varios pueblos salvadoreños tienen nombres conocidos por la gente de Estados Unidos."
+    }
+  },
+  {
+    "id": "usu_geography_009",
+    "category": "usu_geography",
+    "difficulty": "easy",
+    "question": {
+      "en": "Does Usulután have a coastline along the Atlantic Ocean?",
+      "es": "Tiene Usulután costa en el océano Atlántico?"
+    },
+    "answer": {
+      "en": "No.",
+      "es": "No."
+    },
+    "fact": {
+      "en": "El Salvador is the only Central American country without a Caribbean coastline. Its entire maritime coastline faces the Pacific Ocean.",
+      "es": "El Salvador es el único país de Centroamérica que no tiene costa en el Caribe. Toda su costa marítima se encuentra frente al océano Pacífico."
+    },
+    "sources": [
+      "https://www.compassion.com/about-us/where-we-work/el-salvador-facts/",
+      "https://www.municipiosdeelsalvador.com/usulutan"
+    ],
+    "hint": {
+      "en": "Consider which side of Central America El Salvador faces.",
+      "es": "Considerá hacia qué lado de Centroamérica está ubicado El Salvador."
+    }
+  },
+  {
+    "id": "usu_geography_010",
+    "category": "usu_geography",
+    "difficulty": "hard",
+    "question": {
+      "en": "According to the earlier SNET active-volcano classification, how many individual volcanoes were identified as active in El Salvador?",
+      "es": "Según la clasificación anterior de volcanes activos del SNET, cuántos volcanes individuales se identificaron como activos en El Salvador?"
+    },
+    "hint": {
+      "en": "The number is greater than the number of departments in El Salvador but less than 30.",
+      "es": "La cantidad es mayor que el número de departamentos de El Salvador, pero menor que 30."
+    },
+    "answer": {
+      "en": "23 volcanoes.",
+      "es": "23 volcanes."
+    },
+    "fact": {
+      "en": "El Salvador lies along the Pacific Ring of Fire, and approximately 90% of its territory consists of volcanic materials. Volcanic soils contribute to the country’s fertile agricultural land, particularly in coffee-growing regions.",
+      "es": "El Salvador forma parte del Cinturón de Fuego del Pacífico y aproximadamente el 90 % de su territorio está compuesto por materiales volcánicos. Los suelos volcánicos contribuyen a la fertilidad de las tierras agrícolas, especialmente en las zonas cafetaleras."
+    },
+    "reviewNote": {
+      "en": "The newer 2025 volcanic atlas identifies 36 active volcanoes using updated criteria; 23 is the figure from the earlier SNET classification.",
+      "es": "El atlas vulcanológico de 2025 identifica 36 volcanes activos con criterios actualizados; 23 corresponde a la clasificación anterior del SNET."
+    },
+    "sources": [
+      "https://www.snet.gob.sv/ver/vulcanologia/volcanes%2Bde%2Bel%2Bsalvador/volcanes%2Bactivos/",
+      "https://srt.snet.gob.sv/biblioteca_doa/public/uploads/archivos/2025-10-30_210359_6_Ficha%20tecnica_Atlas%20Vulcanologico.pdf#page=2"
     ]
   },
   {
-    "id": "salvador-geography-volcano",
-    "category": "salvador-geography",
-    "difficulty": "hard",
+    "id": "usu_geography_011",
+    "category": "usu_geography",
+    "difficulty": "moderate",
     "question": {
       "en": "What is the tallest volcano in El Salvador?",
       "es": "Cuál es el volcán más alto de El Salvador?"
     },
+    "hint": {
+      "en": "It is located in the western part of the country and has a turquoise crater lake.",
+      "es": "Queda en la zona occidental del país y tiene una laguna de color turquesa dentro de su cráter."
+    },
     "answer": {
-      "en": "Santa Ana Volcano, also known as Ilamatepec",
-      "es": "Volcán de Santa Ana, también conocido como Ilamatepec"
+      "en": "Santa Ana Volcano, also known as Ilamatepec.",
+      "es": "Volcán de Santa Ana, también conocido como Ilamatepec."
     },
     "fact": {
-      "en": "Ilamatepec rises about 2,381 meters above sea level. El Salvador's highest point overall is Cerro El Pital, a mountain on the border with Honduras.",
-      "es": "El Ilamatepec alcanza unos 2,381 metros sobre el nivel del mar. El punto más alto de todo El Salvador es el cerro El Pital, una montaña en la frontera con Honduras."
+      "en": "The volcano rises approximately 2,381 meters (7,812 feet) above sea level. It forms part of the Los Volcanes complex alongside Izalco Volcano and Cerro Verde.",
+      "es": "El volcán alcanza aproximadamente 2,381 metros sobre el nivel del mar. Forma parte del Complejo Los Volcanes junto con el volcán de Izalco y el Cerro Verde."
     },
+    "alternatives": [
+      {
+        "en": "Santa Ana or Ilamatepec",
+        "es": "Santa Ana o Ilamatepec"
+      }
+    ],
     "sources": [
-      "https://www.worldatlas.com/maps/el-salvador",
-      "https://elsalvador.travel/esp/en/volcan-de-santa-ana-ilamatepec/"
+      "https://www.ambiente.gob.sv/volcan-de-santa-ana-conquista-el-volcan-mas-alto-de-el-salvador/",
+      "https://www.ambiente.gob.sv/asi-se-monitorea-el-volcan-de-santa-ana-para-estar-preparados/"
     ]
   },
   {
-    "id": "salvador-cuisine-curtido",
-    "category": "salvador-cuisine",
+    "id": "usu_culture_001",
+    "category": "usu_culture",
     "difficulty": "easy",
     "question": {
-      "en": "What is the traditional cabbage side dish served with pupusas called?",
-      "es": "Cómo se llama el acompañamiento de repollo que tradicionalmente se sirve con las pupusas?"
+      "en": "What type of animal is an ocelot, the animal associated with the name Usulután?",
+      "es": "Qué tipo de animal es el ocelote, relacionado con el nombre Usulután?"
     },
     "answer": {
-      "en": "Curtido",
-      "es": "Curtido"
+      "en": "A wild cat.",
+      "es": "Un felino silvestre."
     },
     "fact": {
-      "en": "Curtido usually combines shredded cabbage, carrots and onions with vinegar. Its fresh tang contrasts beautifully with the warm pupusa, often accompanied by tomato salsa.",
-      "es": "El curtido suele llevar repollo picado, zanahoria y cebolla con vinagre. Su sabor ácido y fresco combina muy bien con la pupusa calientita, que también suele acompañarse con salsa de tomate."
+      "en": "Ocelots are spotted wild cats native to parts of the Americas. They are generally solitary animals and are particularly active at night.",
+      "es": "Los ocelotes son felinos silvestres con manchas, originarios de distintas partes de América. Generalmente son animales solitarios y tienen mayor actividad durante la noche."
     },
     "sources": [
-      "https://www.osa.gob.sv/wp-content/uploads/2017/01/FOLLETO-IAAC2-pdf.pdf#page=10",
-      "https://elsalvador.travel/preforocimap/gastronomia-salvadorena/"
-    ]
+      "https://www.catsg.org/living-species-ocelot",
+      "https://lazoo.org/explore-your-zoo/our-animals/mammals/ocelot/"
+    ],
+    "hint": {
+      "en": "It has a spotted coat and hunts other animals.",
+      "es": "Tiene el pelaje manchado y caza a otros animales."
+    }
   },
   {
-    "id": "salvador-cuisine-revuelta",
-    "category": "salvador-cuisine",
+    "id": "usu_culture_002",
+    "category": "usu_culture",
     "difficulty": "moderate",
     "question": {
-      "en": "What are the three traditional fillings in a pupusa revuelta?",
-      "es": "Cuáles son los tres ingredientes del relleno tradicional de una pupusa revuelta?"
+      "en": "What traditional agricultural nickname has been associated with Usulután?",
+      "es": "Con qué apodo tradicional relacionado con la agricultura se conoce a Usulután?"
     },
     "answer": {
-      "en": "Cheese, beans and ground pork (chicharrón)",
-      "es": "Queso, frijoles y chicharrón"
+      "en": "The Granary of the Republic.",
+      "es": "El Granero de la República."
     },
     "fact": {
-      "en": "Pupusas can be prepared with corn or rice dough. Other beloved fillings include cheese with loroco and beans with cheese, so there is plenty of variety at a pupusería.",
-      "es": "Las pupusas se pueden preparar con masa de maíz o de arroz. Otros rellenos muy queridos son el queso con loroco y los frijoles con queso, así que en una pupusería hay bastante variedad."
+      "en": "Usulután has historically been associated with agricultural production because of its extensive fertile land. Its farming traditions have contributed to the Salvadoran economy and the livelihoods of local families.",
+      "es": "Históricamente, Usulután ha estado relacionado con la producción agrícola gracias a sus extensas tierras fértiles. Sus tradiciones agrícolas han contribuido a la economía salvadoreña y al sustento de muchas familias de la zona."
     },
     "sources": [
-      "https://www.osa.gob.sv/wp-content/uploads/2017/01/FOLLETO-IAAC2-pdf.pdf#page=10"
-    ]
+      "https://diario.elmundo.sv/Nacionales/no-habra-veda-de-armas-en-fiestas-de-usulutan",
+      "https://www.embajadaelsalvador.org/pages/departamentos/zona-oriental/usulutan.php"
+    ],
+    "hint": {
+      "en": "Think of a place where grain is stored.",
+      "es": "Pensá en un lugar donde se guardan los granos."
+    }
   },
   {
-    "id": "salvador-cuisine-shuco",
-    "category": "salvador-cuisine",
-    "difficulty": "hard",
+    "id": "usu_culture_003",
+    "category": "usu_culture",
+    "difficulty": "moderate",
     "question": {
-      "en": "What traditional Salvadoran hot drink is prepared with fermented corn and often served with alguashte?",
-      "es": "Qué bebida caliente típica de El Salvador se prepara con maíz fermentado y se suele servir con alguashte?"
+      "en": "Who is the traditional patron saint of the city of Usulután?",
+      "es": "Quién es la patrona tradicional de la ciudad de Usulután?"
     },
     "answer": {
-      "en": "Atol shuco",
-      "es": "Atol shuco"
+      "en": "Saint Catherine of Alexandria.",
+      "es": "Santa Catalina de Alejandría."
     },
     "fact": {
-      "en": "Fermentation gives this thick corn drink its distinctive flavor. Alguashte is ground squash seed, an ingredient that adds an earthy flavor to a number of Salvadoran dishes.",
-      "es": "La fermentación le da a esta bebida espesa de maíz su sabor particular. El alguashte se hace con semillas molidas de ayote y aporta un sabor especial a varios platillos salvadoreños."
+      "en": "Patron saint celebrations are an important tradition in many Salvadoran communities. These festivities often bring families together through religious observances, music, food and community activities.",
+      "es": "Las fiestas patronales son una tradición importante en muchas comunidades salvadoreñas. Estas celebraciones suelen reunir a las familias con actividades religiosas, música, comida y eventos comunitarios."
     },
     "sources": [
-      "https://www.osa.gob.sv/wp-content/uploads/2017/01/FOLLETO-IAAC2-pdf.pdf#page=10"
+      "https://www.transparencia.gob.sv/institutions/alc-usulutan/documents/180944/download#page=4",
+      "https://diario.elmundo.sv/Nacionales/no-habra-veda-de-armas-en-fiestas-de-usulutan"
+    ],
+    "hint": {
+      "en": "The patronal celebrations take place in late November.",
+      "es": "Las fiestas patronales se celebran a finales de noviembre."
+    }
+  },
+  {
+    "id": "usu_culture_004",
+    "category": "usu_culture",
+    "difficulty": "hard",
+    "question": {
+      "en": "What are the three main colors traditionally associated with the flag of Usulután?",
+      "es": "Cuáles son los tres colores principales de la bandera tradicional de Usulután?"
+    },
+    "answer": {
+      "en": "Green, white and blue.",
+      "es": "Verde, blanco y azul."
+    },
+    "fact": {
+      "en": "Local flags help represent the identity and history of Salvadoran communities. Their colors and symbols are often associated with regional characteristics and traditions.",
+      "es": "Las banderas locales ayudan a representar la identidad y la historia de las comunidades salvadoreñas. Sus colores y símbolos suelen relacionarse con las características y tradiciones de cada región."
+    },
+    "sources": [
+      "https://www.embajadaelsalvador.org/pages/departamentos/zona-oriental/usulutan.php",
+      "https://www.flaggen.com/flags/sv-us.html"
+    ],
+    "reviewNote": {
+      "en": "The traditional flag is documented in secondary references. The original 1965 emblem decree was not located.",
+      "es": "La bandera tradicional está documentada en fuentes secundarias. No se encontró el decreto original de los emblemas de 1965."
+    },
+    "hint": {
+      "en": "Think of the fertile land, peace and the sea.",
+      "es": "Pensá en la tierra fértil, la paz y el mar."
+    }
+  },
+  {
+    "id": "usu_culture_005",
+    "category": "usu_culture",
+    "difficulty": "hard",
+    "question": {
+      "en": "How many historical municipalities are represented by the stars on the traditional departmental flag of Usulután?",
+      "es": "Cuántos municipios históricos representan las estrellas de la bandera departamental tradicional de Usulután?"
+    },
+    "answer": {
+      "en": "23.",
+      "es": "23."
+    },
+    "fact": {
+      "en": "Usulután historically consisted of 23 municipalities before El Salvador's recent municipal restructuring. These former municipalities remain important to local identity and are now organized within a different administrative structure.",
+      "es": "Históricamente, Usulután estaba conformado por 23 municipios antes de la reciente reorganización municipal de El Salvador. Estos antiguos municipios siguen siendo importantes para la identidad local y ahora forman parte de una estructura administrativa diferente."
+    },
+    "sources": [
+      "https://www.embajadaelsalvador.org/pages/departamentos/zona-oriental/usulutan.php",
+      "https://www.flaggen.com/flags/sv-us.html",
+      "https://onec.bcr.gob.sv/observatorio.genero/docs/MAPAS_2016_2017_LEIV.pdf#page=83",
+      "https://www.transparenciafiscal.gob.sv/downloads/pdf/700-DGII-MN-2026-010.pdf#page=13"
+    ],
+    "reviewNote": {
+      "en": "The traditional flag is documented in secondary references. The original 1965 emblem decree was not located.",
+      "es": "La bandera tradicional está documentada en fuentes secundarias. No se encontró el decreto original de los emblemas de 1965."
+    },
+    "hint": {
+      "en": "The number reflects the former local administrative divisions and is between twenty and thirty.",
+      "es": "La cantidad corresponde a las antiguas divisiones municipales y está entre veinte y treinta."
+    }
+  },
+  {
+    "id": "usu_culture_006",
+    "category": "usu_culture",
+    "difficulty": "moderate",
+    "question": {
+      "en": "Name three crops traditionally grown in Usulután.",
+      "es": "Mencioná tres cultivos que tradicionalmente se han producido en Usulután."
+    },
+    "answer": {
+      "en": "Any three of the following: coffee, cotton, corn, sugarcane, coconuts or citrus fruits.",
+      "es": "Cualquier combinación de tres de los siguientes: café, algodón, maíz, caña de azúcar, cocos o cítricos."
+    },
+    "fact": {
+      "en": "Usulután's coastal plains and mountainous areas support different types of agriculture. Cotton was historically important in the lowlands, while coffee cultivation developed in higher-elevation areas.",
+      "es": "Las llanuras costeras y las zonas montañosas de Usulután permiten distintos tipos de agricultura. El algodón tuvo importancia histórica en las tierras bajas, mientras que el café se desarrolló en las zonas de mayor altura."
+    },
+    "sources": [
+      "https://www.embajadaelsalvador.org/pages/departamentos/zona-oriental/usulutan.php",
+      "https://openjicareport.jica.go.jp/pdf/12114229.pdf#page=41",
+      "https://www.mag.gob.sv/2023/08/27/mag-diversificara-la-produccion-agricola-de-la-isla-el-espiritu-santo/"
+    ],
+    "reviewNote": {
+      "en": "Coffee, cotton, corn and coconuts are documented; the historical status of citrus and sugarcane merits further local confirmation.",
+      "es": "Se documentan café, algodón, maíz y cocos; falta confirmar localmente la producción histórica de cítricos y caña de azúcar."
+    },
+    "hint": {
+      "en": "Think of products grown in both the coastal plains and the higher mountains.",
+      "es": "Pensá en productos cultivados tanto en las llanuras costeras como en las montañas."
+    }
+  },
+  {
+    "id": "latam_history_001",
+    "category": "latam_history",
+    "difficulty": "moderate",
+    "question": {
+      "en": "Which South American historical figure was known as El Libertador?",
+      "es": "Qué personaje histórico sudamericano era conocido como El Libertador?"
+    },
+    "answer": {
+      "en": "Simón Bolívar.",
+      "es": "Simón Bolívar."
+    },
+    "fact": {
+      "en": "Bolívar played a major role in the independence of several South American countries from Spanish rule. Bolivia was named in his honor.",
+      "es": "Bolívar desempeñó un papel importante en la independencia de varios países sudamericanos del dominio español. Bolivia recibió su nombre en honor a él."
+    },
+    "sources": [
+      "https://academic.oup.com/book/48662",
+      "https://postalmuseum.si.edu/exhibition/celebrating-hispanic-heritage-independence/sim%C3%B3n-bol%C3%ADvar"
+    ],
+    "hint": {
+      "en": "A South American country was named in his honor.",
+      "es": "Un país sudamericano recibió su nombre en honor a él."
+    }
+  },
+  {
+    "id": "latam_history_002",
+    "category": "latam_history",
+    "difficulty": "easy",
+    "question": {
+      "en": "Which ancient civilization built Machu Picchu?",
+      "es": "Qué civilización antigua construyó Machu Picchu?"
+    },
+    "answer": {
+      "en": "The Incas.",
+      "es": "Los incas."
+    },
+    "fact": {
+      "en": "Machu Picchu was built during the 15th century in the Andes Mountains. Its impressive stone construction demonstrates the engineering abilities of the Inca civilization.",
+      "es": "Machu Picchu fue construido durante el siglo XV en la cordillera de los Andes. Sus impresionantes construcciones de piedra demuestran las habilidades de ingeniería de la civilización inca."
+    },
+    "sources": [
+      "https://whc.unesco.org/en/list/274"
+    ],
+    "hint": {
+      "en": "Their empire had its center in Cusco.",
+      "es": "Su imperio tenía su centro en Cusco."
+    }
+  },
+  {
+    "id": "latam_history_003",
+    "category": "latam_history",
+    "difficulty": "moderate",
+    "question": {
+      "en": "What Indigenous language was widely used throughout the Inca Empire?",
+      "es": "Qué idioma indígena se utilizaba ampliamente en el Imperio inca?"
+    },
+    "answer": {
+      "en": "Quechua.",
+      "es": "Quechua."
+    },
+    "fact": {
+      "en": "Quechua was widely used across the Inca Empire as a means of communication. Today, varieties of Quechua are still spoken by millions of people in South America.",
+      "es": "El quechua se utilizaba ampliamente en el Imperio inca como medio de comunicación. Actualmente, distintas variedades del quechua siguen siendo habladas por millones de personas en Sudamérica."
+    },
+    "sources": [
+      "https://bdpi.cultura.gob.pe/lenguas/quechua",
+      "https://www.smithsonianmag.com/smithsonian-institution/how-inca-empire-engineered-road-would-endure-centuries-180955709/"
+    ],
+    "hint": {
+      "en": "It remains widely spoken in the Andes today.",
+      "es": "Todavía se habla ampliamente en los Andes."
+    }
+  },
+  {
+    "id": "latam_history_004",
+    "category": "latam_history",
+    "difficulty": "hard",
+    "question": {
+      "en": "Of the present-day countries that once formed Gran Colombia, which has the largest population?",
+      "es": "De los países actuales que formaron parte de la Gran Colombia, cuál tiene la mayor población?"
+    },
+    "answer": {
+      "en": "Colombia.",
+      "es": "Colombia."
+    },
+    "fact": {
+      "en": "Gran Colombia included territories that now belong to Colombia, Venezuela, Ecuador and Panama. The union dissolved during the early 19th century, eventually giving rise to separate countries.",
+      "es": "La Gran Colombia incluía territorios que actualmente pertenecen a Colombia, Venezuela, Ecuador y Panamá. La unión se disolvió durante la primera parte del siglo XIX, dando origen con el tiempo a países separados."
+    },
+    "sources": [
+      "https://data.worldbank.org/indicator/SP.POP.TOTL?locations=ZJ&most_recent_value_desc=true",
+      "https://www.museonacional.gov.co/elementosDifusion/2022/Expo.Temporales/Antonio_Caro/2.pdf#page=72"
+    ],
+    "hint": {
+      "en": "Its capital is high in the Andes, and its Caribbean coast includes Cartagena.",
+      "es": "Su capital está en lo alto de los Andes y su costa caribeña incluye Cartagena."
+    }
+  },
+  {
+    "id": "latam_geography_001",
+    "category": "latam_geography",
+    "difficulty": "easy",
+    "question": {
+      "en": "In which country is Machu Picchu located?",
+      "es": "En qué país queda Machu Picchu?"
+    },
+    "answer": {
+      "en": "Peru.",
+      "es": "Perú."
+    },
+    "fact": {
+      "en": "Machu Picchu is located high in the Peruvian Andes near the city of Cusco. It is one of the most internationally recognized archaeological sites in South America.",
+      "es": "Machu Picchu queda en lo alto de los Andes peruanos, cerca de la ciudad de Cusco. Es uno de los sitios arqueológicos más reconocidos internacionalmente de Sudamérica."
+    },
+    "sources": [
+      "https://whc.unesco.org/en/list/274"
+    ],
+    "hint": {
+      "en": "Think of a country along the Andes Mountains whose capital is Lima.",
+      "es": "Pensá en un país de la cordillera de los Andes cuya capital es Lima."
+    }
+  },
+  {
+    "id": "latam_geography_002",
+    "category": "latam_geography",
+    "difficulty": "easy",
+    "question": {
+      "en": "Which Latin American country has Portuguese as its official language?",
+      "es": "Qué país latinoamericano tiene el portugués como idioma oficial?"
+    },
+    "answer": {
+      "en": "Brazil.",
+      "es": "Brasil."
+    },
+    "fact": {
+      "en": "Brazil was colonized by Portugal, unlike most of its Spanish-speaking neighbors. It is now home to the largest Portuguese-speaking population in the world.",
+      "es": "Brasil fue colonizado por Portugal, a diferencia de la mayoría de sus vecinos de habla española. Actualmente cuenta con la población de habla portuguesa más grande del mundo."
+    },
+    "sources": [
+      "https://www.gov.br/studyinbrazil/en/study-research-in-brasil/about-brazil"
+    ],
+    "hint": {
+      "en": "Its capital was purpose-built in the interior in the twentieth century.",
+      "es": "Su capital fue construida especialmente en el interior durante el siglo XX."
+    }
+  },
+  {
+    "id": "latam_geography_003",
+    "category": "latam_geography",
+    "difficulty": "easy",
+    "question": {
+      "en": "In which country is the Panama Canal located?",
+      "es": "En qué país queda el Canal de Panamá?"
+    },
+    "answer": {
+      "en": "Panama.",
+      "es": "Panamá."
+    },
+    "fact": {
+      "en": "The Panama Canal connects the Atlantic and Pacific oceans through Central America. It allows ships to avoid the much longer journey around the southern tip of South America.",
+      "es": "El Canal de Panamá conecta los océanos Atlántico y Pacífico a través de Centroamérica. Permite que los barcos eviten el recorrido mucho más largo alrededor del extremo sur de Sudamérica."
+    },
+    "sources": [
+      "https://pancanal.com/en/history-of-the-panama-canal/",
+      "https://pancanal.com/en/connectivity/"
+    ],
+    "hint": {
+      "en": "Its location is on the narrow isthmus just west of Colombia.",
+      "es": "Su ubicación está en el estrecho istmo al oeste de Colombia."
+    }
+  },
+  {
+    "id": "latam_geography_004",
+    "category": "latam_geography",
+    "difficulty": "moderate",
+    "question": {
+      "en": "Which Latin American country has the largest population?",
+      "es": "Qué país de Latinoamérica tiene la mayor población?"
+    },
+    "answer": {
+      "en": "Brazil.",
+      "es": "Brasil."
+    },
+    "fact": {
+      "en": "Brazil has a population of more than 200 million people and occupies nearly half of South America's land area. Its population reflects a wide variety of cultural and ancestral backgrounds.",
+      "es": "Brasil tiene una población de más de 200 millones de habitantes y ocupa casi la mitad del territorio de Sudamérica. Su población refleja una gran diversidad de culturas y orígenes."
+    },
+    "sources": [
+      "https://data.worldbank.org/indicator/SP.POP.TOTL?locations=ZJ&most_recent_value_desc=true",
+      "https://www.gov.br/studyinbrazil/en/study-research-in-brasil/about-brazil"
+    ],
+    "hint": {
+      "en": "Think of the country that occupies almost half of South America.",
+      "es": "Pensá en el país que ocupa casi la mitad de Sudamérica."
+    }
+  },
+  {
+    "id": "latam_geography_005",
+    "category": "latam_geography",
+    "difficulty": "moderate",
+    "question": {
+      "en": "Which country contains the largest portion of the Amazon rainforest?",
+      "es": "Qué país tiene la mayor parte de la selva amazónica?"
+    },
+    "answer": {
+      "en": "Brazil.",
+      "es": "Brasil."
+    },
+    "fact": {
+      "en": "The Amazon rainforest extends across several South American countries, but its largest portion lies within Brazil. It contains extraordinary biodiversity and plays an important role in regional rainfall patterns.",
+      "es": "La selva amazónica se extiende por varios países sudamericanos, pero su mayor parte se encuentra en Brasil. Alberga una enorme diversidad de especies y desempeña un papel importante en los patrones de lluvia de la región."
+    },
+    "sources": [
+      "https://rainforests.mongabay.com/brazil/",
+      "https://www.worldwildlife.org/places/amazon/",
+      "https://www.wwf.org.uk/learn/places/amazon"
+    ],
+    "hint": {
+      "en": "This country is home to the city of Manaus.",
+      "es": "Este país alberga la ciudad de Manaos."
+    }
+  },
+  {
+    "id": "latam_culture_001",
+    "category": "latam_culture",
+    "difficulty": "easy",
+    "question": {
+      "en": "In which country did mariachi music originate?",
+      "es": "En qué país se originó la música mariachi?"
+    },
+    "answer": {
+      "en": "Mexico.",
+      "es": "México."
+    },
+    "fact": {
+      "en": "Mariachi developed in western Mexico and became one of the country's most recognizable musical traditions. Its ensembles commonly include violins, trumpets and traditional string instruments.",
+      "es": "El mariachi se desarrolló en el occidente de México y se convirtió en una de las tradiciones musicales más reconocidas del país. Sus agrupaciones suelen incluir violines, trompetas e instrumentos tradicionales de cuerda."
+    },
+    "sources": [
+      "https://ich.unesco.org/en/RL/mariachi-string-music-song-and-trumpet-00575"
+    ],
+    "hint": {
+      "en": "Jalisco is especially associated with this musical tradition.",
+      "es": "Jalisco está especialmente relacionado con esta tradición musical."
+    }
+  },
+  {
+    "id": "latam_culture_002",
+    "category": "latam_culture",
+    "difficulty": "moderate",
+    "question": {
+      "en": "Which Mexican artist painted The Two Fridas?",
+      "es": "Qué artista mexicana pintó Las dos Fridas?"
+    },
+    "answer": {
+      "en": "Frida Kahlo.",
+      "es": "Frida Kahlo."
+    },
+    "fact": {
+      "en": "Frida Kahlo became internationally recognized for her expressive self-portraits and distinctive artistic style. Her paintings frequently explored personal identity, emotions and Mexican culture.",
+      "es": "Frida Kahlo alcanzó reconocimiento internacional por sus expresivos autorretratos y su estilo artístico particular. Sus pinturas frecuentemente exploraban la identidad personal, las emociones y la cultura mexicana."
+    },
+    "sources": [
+      "https://mam.inba.gob.mx/destacadas.html",
+      "https://inba.gob.mx/prensa/14230/internautas-pueden-conocer-a-las-dos-fridas"
+    ],
+    "hint": {
+      "en": "She is known for striking self-portraits and lived at the Blue House.",
+      "es": "Es conocida por sus llamativos autorretratos y vivió en la Casa Azul."
+    }
+  },
+  {
+    "id": "latam_culture_003",
+    "category": "latam_culture",
+    "difficulty": "hard",
+    "question": {
+      "en": "In which two South American countries did tango originate?",
+      "es": "En cuáles dos países sudamericanos se originó el tango?"
+    },
+    "answer": {
+      "en": "Argentina and Uruguay.",
+      "es": "Argentina y Uruguay."
+    },
+    "fact": {
+      "en": "Tango developed around the Río de la Plata, particularly in Buenos Aires and Montevideo. It combined musical and dance traditions from several cultural communities before becoming internationally popular.",
+      "es": "El tango se desarrolló alrededor del Río de la Plata, especialmente en Buenos Aires y Montevideo. Combinó tradiciones musicales y de baile de distintas comunidades culturales antes de alcanzar fama internacional."
+    },
+    "sources": [
+      "https://ich.unesco.org/es/RL?RL=00258"
+    ],
+    "hint": {
+      "en": "Both countries have major cities along the Río de la Plata.",
+      "es": "Ambos países tienen ciudades importantes junto al Río de la Plata."
+    }
+  },
+  {
+    "id": "latam_culture_004",
+    "category": "latam_culture",
+    "difficulty": "easy",
+    "question": {
+      "en": "What Mexican holiday honors and remembers loved ones who have passed away?",
+      "es": "Qué celebración mexicana honra y recuerda a los seres queridos que han fallecido?"
+    },
+    "answer": {
+      "en": "Day of the Dead.",
+      "es": "Día de Muertos."
+    },
+    "fact": {
+      "en": "Families traditionally create altars decorated with photographs, flowers, candles and favorite foods of their loved ones. The celebration emphasizes remembrance and the continuing importance of family connections.",
+      "es": "Las familias tradicionalmente preparan altares decorados con fotografías, flores, velas y las comidas favoritas de sus seres queridos. La celebración destaca el recuerdo y la importancia de mantener vivos los lazos familiares."
+    },
+    "sources": [
+      "https://ich.unesco.org/en/lists?RL=00054"
     ],
     "alternatives": [
       {
-        "en": "Atol chuco",
-        "es": "Atol chuco"
+        "en": "Día de los Muertos",
+        "es": "Día de los Muertos"
       }
-    ]
+    ],
+    "hint": {
+      "en": "Families often prepare altars with marigolds and photographs.",
+      "es": "Las familias suelen preparar altares con flores de cempasúchil y fotografías."
+    }
   },
   {
-    "id": "salvador-slang-cipote",
-    "category": "salvador-slang",
+    "id": "latam_culture_005",
+    "category": "latam_culture",
     "difficulty": "easy",
     "question": {
-      "en": "What does the word \"cipote\" usually mean when referring to a young person?",
-      "es": "Qué significa la palabra \"cipote\" cuando se habla de un menor?"
+      "en": "In which country did tequila originate?",
+      "es": "En qué país se originó el tequila?"
     },
     "answer": {
-      "en": "Kid or youngster",
-      "es": "Niño o muchacho"
+      "en": "Mexico.",
+      "es": "México."
     },
     "fact": {
-      "en": "The word is also used in Honduras and Nicaragua, showing how neighboring countries share everyday expressions. In El Salvador, the feminine form is cipota.",
-      "es": "La palabra también se usa en Honduras y Nicaragua, una muestra de las expresiones cotidianas que comparten los países vecinos. En El Salvador, la forma femenina es cipota."
+      "en": "Tequila is produced from the blue agave plant and is strongly associated with the Mexican state of Jalisco. Its production is regulated to protect its geographic origin and traditional methods.",
+      "es": "El tequila se produce a partir del agave azul y está estrechamente relacionado con el estado mexicano de Jalisco. Su producción está regulada para proteger su origen geográfico y sus métodos tradicionales."
     },
     "sources": [
-      "https://www.asale.org/damer/cipote"
-    ]
+      "https://whc.unesco.org/en/list/1209"
+    ],
+    "hint": {
+      "en": "This country is home to the region of Jalisco.",
+      "es": "Este país alberga la región de Jalisco."
+    }
   },
   {
-    "id": "salvador-slang-chunche",
-    "category": "salvador-slang",
-    "difficulty": "moderate",
-    "question": {
-      "en": "If a Salvadoran says \"Pasame ese chunche,\" what are they asking you to do?",
-      "es": "Si un salvadoreño te dice \"Pasame ese chunche\", qué te está pidiendo?"
-    },
-    "answer": {
-      "en": "Hand me that thing",
-      "es": "Pasame ese objeto"
-    },
-    "fact": {
-      "en": "Chunche is a handy everyday word when the name of an object escapes you. It is used in several Central American countries and can refer to a tool, device or other unspecified object.",
-      "es": "Chunche es una palabra muy útil cuando no te acordás del nombre de algún objeto. Se usa en varios países de Centroamérica y puede referirse a una herramienta, un aparato u otra cosa sin especificar."
-    },
-    "sources": [
-      "https://www.asale.org/damer/%20chunche"
-    ]
-  },
-  {
-    "id": "salvador-slang-pisto",
-    "category": "salvador-slang",
-    "difficulty": "hard",
-    "question": {
-      "en": "What does the Salvadoran expression \"Ese es otro pisto\" mean?",
-      "es": "Qué significa la expresión salvadoreña \"Ese es otro pisto\"?"
-    },
-    "answer": {
-      "en": "That's a different matter",
-      "es": "Ese es otro asunto"
-    },
-    "fact": {
-      "en": "Pisto commonly means money in El Salvador and several neighboring countries. This particular expression has a figurative meaning and is useful when a conversation shifts to a separate issue.",
-      "es": "Pisto suele significar dinero en El Salvador y en varios países vecinos. Esta expresión tiene un sentido figurado y se usa cuando la conversación pasa a un asunto distinto."
-    },
-    "sources": [
-      "https://www.asale.org/damer/pisto/"
-    ]
-  },
-  {
-    "id": "christmas-history-candles",
-    "category": "christmas-history",
+    "id": "latam_culture_006",
+    "category": "latam_culture",
     "difficulty": "easy",
     "question": {
-      "en": "Before electric Christmas lights, what did people traditionally use to illuminate Christmas trees?",
-      "es": "Antes de las luces eléctricas, qué usaban las personas para iluminar los árboles de Navidad?"
+      "en": "In which country was the singer Shakira born?",
+      "es": "En qué país nació la cantante Shakira?"
     },
     "answer": {
-      "en": "Candles",
-      "es": "Velas"
+      "en": "Colombia.",
+      "es": "Colombia."
     },
     "fact": {
-      "en": "Families sometimes attached small metal holders to tree branches to support real candles. Electric strings of lights eventually made decorating the trees considerably safer.",
-      "es": "Algunas familias colocaban pequeños soportes metálicos en las ramas para sostener velas de verdad. Con el tiempo, las series de luces eléctricas hicieron mucho más seguro decorar los árboles."
+      "en": "Shakira was born in Barranquilla, a city on Colombia's Caribbean coast. She began her musical career at a young age and later achieved worldwide success in both Spanish and English.",
+      "es": "Shakira nació en Barranquilla, una ciudad ubicada en la costa caribeña de Colombia. Comenzó su carrera musical desde muy joven y posteriormente alcanzó fama mundial tanto en español como en inglés."
     },
     "sources": [
-      "https://americanhistory.si.edu/explore/stories/illuminating-thoughts-holidays",
-      "https://www.loc.gov/everyday-mysteries/categories/technology/item/who-invented-electric-christmas-lights/"
-    ]
-  },
-  {
-    "id": "christmas-history-nicholas",
-    "category": "christmas-history",
-    "difficulty": "moderate",
-    "question": {
-      "en": "Which historical saint inspired the character of Santa Claus?",
-      "es": "En qué santo se inspiró el personaje de Santa Claus?"
-    },
-    "answer": {
-      "en": "Saint Nicholas",
-      "es": "San Nicolás"
-    },
-    "fact": {
-      "en": "Saint Nicholas became associated with generosity and gifts for children. Dutch and German traditions about him helped shape the American Santa Claus that became familiar around the world.",
-      "es": "San Nicolás llegó a asociarse con la generosidad y los regalos para los niños. Las tradiciones neerlandesas y alemanas sobre él ayudaron a formar la imagen de Santa Claus que se hizo conocida en todo el mundo."
-    },
-    "sources": [
-      "https://blogs.loc.gov/folklife/2018/12/christmas-cousins-father-christmas-and-santa-claus/"
-    ]
-  },
-  {
-    "id": "christmas-history-card",
-    "category": "christmas-history",
-    "difficulty": "hard",
-    "question": {
-      "en": "In which country was the first commercial Christmas card produced?",
-      "es": "En qué país se creó la primera tarjeta navideña comercial?"
-    },
-    "answer": {
-      "en": "England",
-      "es": "Inglaterra"
-    },
-    "fact": {
-      "en": "English postal reformer Henry Cole promoted the first commercial Christmas greeting card during the Victorian era. The idea grew into a popular industry on both sides of the Atlantic.",
-      "es": "Durante la época victoriana, el reformador del correo inglés Henry Cole impulsó la primera tarjeta navideña comercial. La idea llegó a convertirse en una industria popular a ambos lados del Atlántico."
-    },
-    "sources": [
-      "https://postalmuseum.si.edu/node/1920"
-    ]
-  },
-  {
-    "id": "world-traditions-pinata",
-    "category": "world-traditions",
-    "difficulty": "easy",
-    "question": {
-      "en": "What festive object filled with candy do children traditionally break during Mexican Christmas posadas?",
-      "es": "Qué objeto lleno de dulces suelen quebrar los niños durante las posadas navideñas en México?"
-    },
-    "answer": {
-      "en": "A piñata",
-      "es": "Una piñata"
-    },
-    "fact": {
-      "en": "Traditional Mexican posada piñatas may be shaped like seven-pointed stars. Besides candy, families fill them with seasonal fruits, peanuts and pieces of sugarcane.",
-      "es": "Las piñatas tradicionales de las posadas mexicanas pueden tener forma de estrella de siete picos. Además de dulces, las familias las rellenan con frutas de temporada, maní y trozos de caña de azúcar."
-    },
-    "sources": [
-      "https://www.gob.mx/agricultura/es/articulos/una-posada-no-es-posada-si-falta-la-pinata",
-      "https://folklife.si.edu/magazine/foodways-holidays-las-posadas"
-    ]
-  },
-  {
-    "id": "world-traditions-kings",
-    "category": "world-traditions",
-    "difficulty": "moderate",
-    "question": {
-      "en": "In Spain, who traditionally brings children presents in early January?",
-      "es": "En España, quiénes tradicionalmente les llevan regalos a los niños a principios de enero?"
-    },
-    "answer": {
-      "en": "The Three Wise Men",
-      "es": "Los Reyes Magos"
-    },
-    "fact": {
-      "en": "Many Spanish cities celebrate with elaborate Three Kings parades on the evening before Epiphany. Children then go to sleep anticipating the presents that may appear the following morning.",
-      "es": "Muchas ciudades españolas celebran con grandes desfiles de los Reyes Magos en la víspera de la Epifanía. Después, los niños se van a dormir esperando encontrar regalos a la mañana siguiente."
-    },
-    "sources": [
-      "https://www.spain.info/en/top/christmas-madrid/"
-    ]
-  },
-  {
-    "id": "world-traditions-befana",
-    "category": "world-traditions",
-    "difficulty": "hard",
-    "question": {
-      "en": "In which European country does a witch called La Befana traditionally bring gifts to children?",
-      "es": "En qué país europeo una bruja llamada La Befana tradicionalmente les lleva regalos a los niños?"
-    },
-    "answer": {
-      "en": "Italy",
-      "es": "Italia"
-    },
-    "fact": {
-      "en": "In Italian folklore, La Befana travels on a broom during the night before Epiphany. Children leave stockings for her to fill with sweets or symbolic pieces of coal.",
-      "es": "En la tradición italiana, La Befana viaja en una escoba durante la noche anterior a la Epifanía. Los niños dejan medias para que las llene de dulces o de pedacitos de carbón simbólico."
-    },
-    "sources": [
-      "https://www.italia.it/en/italy/things-to-do/epiphany-in-italy-befana-meaning-and-traditions"
-    ]
-  },
-  {
-    "id": "christmas-media-grinch",
-    "category": "christmas-media",
-    "difficulty": "easy",
-    "question": {
-      "en": "What green Christmas character tries to steal Christmas from an entire town?",
-      "es": "Qué personaje verde intenta robarse la Navidad de todo un pueblo?"
-    },
-    "answer": {
-      "en": "The Grinch",
-      "es": "El Grinch"
-    },
-    "fact": {
-      "en": "Dr. Seuss introduced readers to the Grinch and the residents of Who-ville in his classic picture book. Its story uses an unlikely holiday villain to explore kindness and the meaning of Christmas.",
-      "es": "El Dr. Seuss presentó al Grinch y a los habitantes de Villa Quién en su clásico libro ilustrado. La historia utiliza a un curioso villano navideño para explorar la bondad y el significado de la Navidad."
-    },
-    "sources": [
-      "https://www.drseuss.com/books/how-the-grinch-stole-christmas-9780394800790",
-      "https://www.randomhouse.com/kids/pdf/cd_backlistcatalog_2007.pdf#page=264",
-      "https://www.freeform.com/movies-and-specials/962ff4a4-c559-40b5-9592-236f397a39af"
-    ]
-  },
-  {
-    "id": "christmas-media-mariah",
-    "category": "christmas-media",
-    "difficulty": "moderate",
-    "question": {
-      "en": "Which famous female singer performs the Christmas hit \"All I Want for Christmas Is You\"?",
-      "es": "Qué famosa cantante interpreta la canción navideña \"All I Want for Christmas Is You\"?"
-    },
-    "answer": {
-      "en": "Mariah Carey",
-      "es": "Mariah Carey"
-    },
-    "fact": {
-      "en": "The song was the lead single from Carey's holiday album Merry Christmas, released in the 1990s. It grew into a seasonal favorite and has repeatedly returned to the charts in December.",
-      "es": "La canción fue el primer sencillo del álbum navideño Merry Christmas de Carey, publicado en los años 90. Se convirtió en un clásico de la temporada y ha vuelto repetidamente a las listas de éxitos en diciembre."
-    },
-    "sources": [
-      "https://www.grammy.com/news/mariah-careys-enduring-all-i-want-christmas-you-breaks-three-guinness-world-records/"
-    ]
-  },
-  {
-    "id": "christmas-media-feliciano",
-    "category": "christmas-media",
-    "difficulty": "hard",
-    "question": {
-      "en": "Which Puerto Rican singer wrote and originally recorded the Christmas song \"Feliz Navidad\"?",
-      "es": "Qué cantante puertorriqueño escribió y grabó originalmente la canción \"Feliz Navidad\"?"
-    },
-    "answer": {
-      "en": "José Feliciano",
-      "es": "José Feliciano"
-    },
-    "fact": {
-      "en": "The song uses both Spanish and English, helping it become a favorite far beyond Puerto Rico. The Library of Congress has recognized the recording as part of the United States National Recording Registry.",
-      "es": "La canción combina el español y el inglés, lo que ayudó a que se volviera un clásico más allá de Puerto Rico. La Biblioteca del Congreso reconoció la grabación al incorporarla al Registro Nacional de Grabaciones de Estados Unidos."
-    },
-    "sources": [
-      "https://www.loc.gov/programs/national-recording-preservation-board/recording-registry/descriptions-and-essays/latin-artists-on-the-recording-registry/",
-      "https://www.loc.gov/static/portals/about/documents/gazette/46_Gazette_121120_web.pdf#page=8",
-      "https://www.grammy.com/news/for-the-record-jose-feliciano-feliz-navidad-christmas-classic-50th-anniversary-story-making/"
-    ]
-  },
-  {
-    "id": "latin-music-selena",
-    "category": "latin-music",
-    "difficulty": "easy",
-    "question": {
-      "en": "Which singer was famous for the songs \"Amor Prohibido\" and \"Bidi Bidi Bom Bom\"?",
-      "es": "Qué cantante se hizo famosa por las canciones \"Amor Prohibido\" y \"Bidi Bidi Bom Bom\"?"
-    },
-    "answer": {
-      "en": "Selena Quintanilla",
-      "es": "Selena Quintanilla"
-    },
-    "fact": {
-      "en": "Widely known as the Queen of Tejano Music, Selena blended Mexican-American musical traditions with pop influences. Her hits helped introduce Tejano music to a much wider international audience.",
-      "es": "Conocida como la Reina de la Música Tejana, Selena combinaba tradiciones musicales mexicanoestadounidenses con influencias del pop. Sus éxitos ayudaron a llevar la música tejana a un público internacional mucho más amplio."
-    },
-    "sources": [
-      "https://www.grammy.com/news/selena-forever-remembering-latin-pop-icon-25-years-later/",
-      "https://www.smithsonianmag.com/blogs/national-museum-american-history/2021/10/06/ten-objects-latinx-history/"
-    ]
-  },
-  {
-    "id": "latin-music-celia",
-    "category": "latin-music",
-    "difficulty": "moderate",
-    "question": {
-      "en": "Which Cuban singer was known as the Queen of Salsa?",
-      "es": "Qué cantante cubana era conocida como la Reina de la Salsa?"
-    },
-    "answer": {
-      "en": "Celia Cruz",
-      "es": "Celia Cruz"
-    },
-    "fact": {
-      "en": "Celia Cruz made her joyful cry of \"¡Azúcar!\" famous around the world. Her colorful rumba dresses became part of her stage identity, and one of them is preserved at the Smithsonian.",
-      "es": "Celia Cruz hizo famoso en todo el mundo su alegre grito de \"¡Azúcar!\". Sus coloridos vestidos de rumba se volvieron parte de su identidad artística, y uno de ellos se conserva en el Smithsonian."
-    },
-    "sources": [
-      "https://www.smithsonianmag.com/blogs/national-museum-american-history/2021/10/06/ten-objects-latinx-history/"
-    ]
-  },
-  {
-    "id": "latin-music-bachata",
-    "category": "latin-music",
-    "difficulty": "hard",
-    "question": {
-      "en": "In which Caribbean country did bachata originate?",
-      "es": "En qué país del Caribe se originó la bachata?"
-    },
-    "answer": {
-      "en": "Dominican Republic",
-      "es": "República Dominicana"
-    },
-    "fact": {
-      "en": "Bachata emerged in the Dominican Republic during the 1960s, combining bolero with other Afro-Caribbean musical rhythms. Originally associated with working-class communities, it eventually gained international popularity through artists such as Juan Luis Guerra, Aventura and Romeo Santos.",
-      "es": "La bachata surgió en la República Dominicana en los años 60, combinando el bolero con otros ritmos afrocaribeños. Originalmente asociada con las comunidades trabajadoras, llegó a alcanzar fama internacional gracias a artistas como Juan Luis Guerra, Aventura y Romeo Santos."
-    },
-    "sources": [
-      "https://ich.unesco.org/en/RL/music-and-dance-of-dominican-bachata-01514?RL=01514",
-      "https://dominicanmusicusa.com/genres/bachata/33"
-    ]
-  },
-  {
-    "id": "central-america-tikal",
-    "category": "central-america",
-    "difficulty": "easy",
-    "question": {
-      "en": "Which ancient civilization built the famous pyramids and temples of Tikal in Guatemala?",
-      "es": "Qué civilización antigua construyó las famosas pirámides y templos de Tikal en Guatemala?"
-    },
-    "answer": {
-      "en": "The Maya",
-      "es": "Los mayas"
-    },
-    "fact": {
-      "en": "Tikal was a major Maya city surrounded by the forests of northern Guatemala. Its surviving temples, palaces, plazas and carved inscriptions offer a window into the civilization's history.",
-      "es": "Tikal fue una importante ciudad maya rodeada de los bosques del norte de Guatemala. Sus templos, palacios, plazas e inscripciones talladas nos permiten conocer mejor la historia de esa civilización."
-    },
-    "sources": [
-      "https://whc.unesco.org/en/list/64/"
-    ]
-  },
-  {
-    "id": "central-america-federation",
-    "category": "central-america",
-    "difficulty": "moderate",
-    "question": {
-      "en": "Which five present-day countries originally formed the Federal Republic of Central America?",
-      "es": "Qué cinco países actuales formaban originalmente la República Federal de Centroamérica?"
-    },
-    "answer": {
-      "en": "Guatemala, El Salvador, Honduras, Nicaragua and Costa Rica",
-      "es": "Guatemala, El Salvador, Honduras, Nicaragua y Costa Rica"
-    },
-    "fact": {
-      "en": "During the 1820s, these five countries united to form a single federal republic after gaining independence from Spain. The federation dissolved around 1840, and its members eventually became separate sovereign countries.",
-      "es": "Durante los años 1820, estos cinco países se unieron para formar una sola república federal después de independizarse de España. La federación se disolvió alrededor de 1840 y sus integrantes terminaron convirtiéndose en países soberanos e independientes."
-    },
-    "sources": [
-      "https://history.state.gov//countries/central-american-federation",
-      "https://www.archivonacional.go.cr/web/educativo/catalogo_exposicion_bicentenario.pdf#page=14",
-      "https://iachr.lls.edu/sites/default/files/iachr/Country_Profiles/background_el_salvador.pdf#page=1"
-    ]
-  },
-  {
-    "id": "central-america-belize",
-    "category": "central-america",
-    "difficulty": "hard",
-    "question": {
-      "en": "Which Central American country was formerly known as British Honduras?",
-      "es": "Qué país centroamericano era conocido anteriormente como Honduras Británica?"
-    },
-    "answer": {
-      "en": "Belize",
-      "es": "Belice"
-    },
-    "fact": {
-      "en": "The territory was a British colony and changed its official name to Belize during the 1970s. It later gained independence in the early 1980s.",
-      "es": "El territorio era una colonia británica y cambió su nombre oficial a Belice durante los años 70. Más adelante logró su independencia a principios de los años 80."
-    },
-    "sources": [
-      "https://history.state.gov/countries/belize"
-    ]
-  },
-  {
-    "id": "general-knowledge-elephant",
-    "category": "general-knowledge",
-    "difficulty": "easy",
-    "question": {
-      "en": "What is the largest land animal in the world?",
-      "es": "Cuál es el animal terrestre más grande del mundo?"
-    },
-    "answer": {
-      "en": "African elephant",
-      "es": "Elefante africano"
-    },
-    "fact": {
-      "en": "The African savanna elephant is the largest of the three living elephant species. Adult males can weigh around six metric tons, and their enormous ears help them cool down in hot climates.",
-      "es": "El elefante africano de sabana es el mayor de las tres especies de elefantes que existen actualmente. Los machos adultos pueden pesar unas seis toneladas, y sus enormes orejas les ayudan a refrescarse en climas calurosos."
-    },
-    "sources": [
-      "https://www.wwf.org.uk/learn/fascinating-facts/elephants?ggep_is_embeddable=false",
-      "https://www.naturalhistory.si.edu/sites/default/files/media/file/all-about-animal-adaptations-leveled-readers-11-3-23.pdf#page=100"
+      "https://datateca.unad.edu.co/contenidos/905005/Shakira.pdf#page=1"
     ],
     "alternatives": [
       {
-        "en": "African bush elephant",
-        "es": "Elefante africano de sabana"
+        "en": "Barranquilla, Colombia",
+        "es": "Barranquilla, Colombia"
       }
-    ]
+    ],
+    "hint": {
+      "en": "She was born in a Caribbean port city in South America.",
+      "es": "Nació en una ciudad portuaria del Caribe sudamericano."
+    }
   },
   {
-    "id": "general-knowledge-mars",
-    "category": "general-knowledge",
+    "id": "latam_culture_007",
+    "category": "latam_culture",
+    "difficulty": "easy",
+    "question": {
+      "en": "Which country is famous for the Carnival of Rio de Janeiro?",
+      "es": "Qué país es famoso por el Carnaval de Río de Janeiro?"
+    },
+    "answer": {
+      "en": "Brazil.",
+      "es": "Brasil."
+    },
+    "fact": {
+      "en": "Rio's Carnival is internationally famous for its elaborate costumes, samba music and enormous parade floats. Samba schools spend months preparing their performances for the celebration.",
+      "es": "El Carnaval de Río es reconocido internacionalmente por sus elaborados disfraces, la música samba y sus enormes carrozas. Las escuelas de samba pasan meses preparando sus presentaciones para la celebración."
+    },
+    "sources": [
+      "https://www.visitbrasil.com/en/festivity/carnival-en/"
+    ],
+    "hint": {
+      "en": "The country's official language is Portuguese.",
+      "es": "El idioma oficial de ese país es el portugués."
+    }
+  },
+  {
+    "id": "us_history_001",
+    "category": "us_history",
+    "difficulty": "easy",
+    "question": {
+      "en": "Who was the first president of the United States?",
+      "es": "Quién fue el primer presidente de Estados Unidos?"
+    },
+    "answer": {
+      "en": "George Washington.",
+      "es": "George Washington."
+    },
+    "fact": {
+      "en": "Washington served as the country's first president from 1789 to 1797. The capital of the United States was named in his honor.",
+      "es": "Washington fue el primer presidente del país y gobernó de 1789 a 1797. La capital de Estados Unidos recibió su nombre en honor a él."
+    },
+    "sources": [
+      "https://guides.loc.gov/presidential-inaugurations/1789-1825",
+      "https://www.mountvernon.org/george-washington/the-first-president"
+    ],
+    "hint": {
+      "en": "He commanded the Continental Army during the American Revolution.",
+      "es": "Comandó el Ejército Continental durante la Revolución estadounidense."
+    }
+  },
+  {
+    "id": "us_history_002",
+    "category": "us_history",
     "difficulty": "moderate",
     "question": {
-      "en": "Which planet is known as the Red Planet?",
-      "es": "Qué planeta es conocido como el planeta rojo?"
+      "en": "During which century did the United States declare independence from Great Britain?",
+      "es": "Durante qué siglo declaró Estados Unidos su independencia de Gran Bretaña?"
     },
     "answer": {
-      "en": "Mars",
-      "es": "Marte"
+      "en": "The 18th century.",
+      "es": "El siglo XVIII."
     },
     "fact": {
-      "en": "Iron minerals in the Martian soil react with oxygen and give the surface its rusty reddish appearance. Like Earth, Mars has seasons, although they last longer because its orbit around the Sun takes more time.",
-      "es": "Los minerales de hierro del suelo marciano reaccionan con el oxígeno y le dan a la superficie su aspecto rojizo. Al igual que la Tierra, Marte tiene estaciones, aunque duran más porque tarda más tiempo en dar la vuelta al Sol."
+      "en": "The Declaration of Independence was adopted on July 4, 1776. Independence Day is now celebrated annually with family gatherings, parades and fireworks.",
+      "es": "La Declaración de Independencia fue adoptada el 4 de julio de 1776. Actualmente, el Día de la Independencia se celebra cada año con reuniones familiares, desfiles y fuegos artificiales."
     },
     "sources": [
-      "https://science.nasa.gov/mars/facts/"
-    ]
+      "https://www.archives.gov/milestone-documents/declaration-of-independence"
+    ],
+    "hint": {
+      "en": "Think of the era of the American Revolution and Enlightenment.",
+      "es": "Pensá en la época de la Revolución estadounidense y la Ilustración."
+    }
   },
   {
-    "id": "general-knowledge-photosynthesis",
-    "category": "general-knowledge",
-    "difficulty": "hard",
+    "id": "us_history_003",
+    "category": "us_history",
+    "difficulty": "moderate",
     "question": {
-      "en": "Which gas do plants absorb from the air during photosynthesis?",
-      "es": "Qué gas absorben las plantas del aire durante la fotosíntesis?"
+      "en": "Which country gave the Statue of Liberty to the United States?",
+      "es": "Qué país le regaló la Estatua de la Libertad a Estados Unidos?"
     },
     "answer": {
-      "en": "Carbon dioxide (CO₂)",
-      "es": "Dióxido de carbono (CO₂)"
+      "en": "France.",
+      "es": "Francia."
     },
     "fact": {
-      "en": "Using energy from sunlight, plants combine carbon dioxide with water to make sugars that support their growth. Oxygen is released during this process, connecting the lives of plants and animals.",
-      "es": "Con la energía de la luz solar, las plantas combinan dióxido de carbono con agua para producir azúcares que les permiten crecer. Durante este proceso liberan oxígeno, lo que conecta la vida de las plantas con la de los animales."
+      "en": "The Statue of Liberty was dedicated in New York Harbor in 1886 as a symbol of friendship between France and the United States. It later became an internationally recognized symbol of freedom and immigration.",
+      "es": "La Estatua de la Libertad fue inaugurada en el puerto de Nueva York en 1886 como símbolo de amistad entre Francia y Estados Unidos. Con el tiempo se convirtió en un símbolo internacionalmente reconocido de libertad e inmigración."
     },
     "sources": [
-      "https://ssec.si.edu/node/915"
-    ]
+      "https://www.nps.gov/npnh/learn/news/fact-sheet-stli.htm?fullweb=1"
+    ],
+    "hint": {
+      "en": "Think of a European country famous for its art and architecture.",
+      "es": "Pensá en un país europeo famoso por su arte y arquitectura."
+    }
+  },
+  {
+    "id": "us_history_004",
+    "category": "us_history",
+    "difficulty": "easy",
+    "question": {
+      "en": "Who was the first person to walk on the Moon?",
+      "es": "Quién fue la primera persona en caminar sobre la Luna?"
+    },
+    "answer": {
+      "en": "Neil Armstrong.",
+      "es": "Neil Armstrong."
+    },
+    "fact": {
+      "en": "Armstrong stepped onto the lunar surface during the Apollo 11 mission in 1969. Fellow astronaut Buzz Aldrin joined him shortly afterward while Michael Collins remained in lunar orbit.",
+      "es": "Armstrong pisó la superficie lunar durante la misión Apolo 11 en 1969. Poco después lo acompañó el astronauta Buzz Aldrin, mientras Michael Collins permanecía en órbita lunar."
+    },
+    "sources": [
+      "https://www.nasa.gov/missions/apollo/apollo-11/apollo-11-mission-overview/",
+      "https://science.nasa.gov/resource/saturn-apollo-program-2/"
+    ],
+    "hint": {
+      "en": "He was the commander of Apollo 11.",
+      "es": "Era el comandante de la misión Apolo 11."
+    }
+  },
+  {
+    "id": "us_history_005",
+    "category": "us_history",
+    "difficulty": "moderate",
+    "question": {
+      "en": "How many original colonies formed the United States?",
+      "es": "Cuántas colonias originales formaron Estados Unidos?"
+    },
+    "answer": {
+      "en": "13.",
+      "es": "13."
+    },
+    "fact": {
+      "en": "The original thirteen colonies were located along the eastern coast of North America. The thirteen stripes on the American flag represent these colonies.",
+      "es": "Las trece colonias originales estaban ubicadas a lo largo de la costa oriental de Norteamérica. Las trece franjas de la bandera estadounidense representan a estas colonias."
+    },
+    "sources": [
+      "https://www.usa.gov/flag?linkId=52914460",
+      "https://www.archives.gov/milestone-documents/declaration-of-independence"
+    ],
+    "hint": {
+      "en": "The number is between ten and twenty and is symbolized by stripes on the flag.",
+      "es": "La cantidad está entre diez y veinte y aparece simbolizada en las franjas de la bandera."
+    }
+  },
+  {
+    "id": "us_history_006",
+    "category": "us_history",
+    "difficulty": "moderate",
+    "question": {
+      "en": "Who delivered the famous speech known as I Have a Dream?",
+      "es": "Quién pronunció el famoso discurso conocido como Tengo un sueño?"
+    },
+    "answer": {
+      "en": "Martin Luther King Jr.",
+      "es": "Martin Luther King Jr."
+    },
+    "fact": {
+      "en": "King delivered the speech in Washington, D.C., in 1963 during the March on Washington. It became one of the most recognized speeches in American history.",
+      "es": "King pronunció el discurso en Washington D. C. en 1963 durante la Marcha sobre Washington. Se convirtió en uno de los discursos más reconocidos de la historia estadounidense."
+    },
+    "sources": [
+      "https://www.nps.gov/subjects/civilrights/martin-luther-king.htm"
+    ],
+    "hint": {
+      "en": "He was a civil rights leader and Nobel Peace Prize recipient.",
+      "es": "Fue un líder de los derechos civiles y recibió el Premio Nobel de la Paz."
+    }
+  },
+  {
+    "id": "us_history_007",
+    "category": "us_history",
+    "difficulty": "moderate",
+    "question": {
+      "en": "Which American president appears on the five-dollar bill?",
+      "es": "Qué presidente estadounidense aparece en el billete de cinco dólares?"
+    },
+    "answer": {
+      "en": "Abraham Lincoln.",
+      "es": "Abraham Lincoln."
+    },
+    "fact": {
+      "en": "Lincoln was the sixteenth president of the United States and served during the American Civil War. His portrait also appears on the American one-cent coin.",
+      "es": "Lincoln fue el decimosexto presidente de Estados Unidos y gobernó durante la guerra civil estadounidense. Su retrato también aparece en la moneda estadounidense de un centavo."
+    },
+    "sources": [
+      "https://www.uscurrency.gov/denominations/5",
+      "https://www.usmint.gov/learn/coins-and-medals/circulating-coins/penny"
+    ],
+    "hint": {
+      "en": "He served during the American Civil War.",
+      "es": "Gobernó durante la guerra civil estadounidense."
+    }
+  },
+  {
+    "id": "us_history_008",
+    "category": "us_history",
+    "difficulty": "hard",
+    "question": {
+      "en": "What was the name of the ship that carried the Pilgrims to North America?",
+      "es": "Cómo se llamaba el barco que transportó a los peregrinos a Norteamérica?"
+    },
+    "answer": {
+      "en": "The Mayflower.",
+      "es": "El Mayflower."
+    },
+    "fact": {
+      "en": "The Mayflower carried English settlers across the Atlantic Ocean in 1620. They established a settlement at Plymouth in what is now Massachusetts.",
+      "es": "El Mayflower transportó a colonos ingleses a través del océano Atlántico en 1620. Establecieron un asentamiento en Plymouth, en lo que actualmente es Massachusetts."
+    },
+    "sources": [
+      "https://plimoth.org/for-students/homework-help/who-were-the-pilgrims/"
+    ],
+    "hint": {
+      "en": "The voyage took place in 1620, bringing settlers to Plymouth.",
+      "es": "El viaje ocurrió en 1620 y llevó colonos a Plymouth."
+    }
+  },
+  {
+    "id": "us_history_009",
+    "category": "us_history",
+    "difficulty": "moderate",
+    "question": {
+      "en": "From which country did the United States purchase Alaska?",
+      "es": "A qué país le compró Estados Unidos el territorio de Alaska?"
+    },
+    "answer": {
+      "en": "Russia.",
+      "es": "Rusia."
+    },
+    "fact": {
+      "en": "The United States purchased Alaska from Russia in 1867 for 7.2 million dollars. Alaska later became the country's forty-ninth state in 1959.",
+      "es": "Estados Unidos compró Alaska a Rusia en 1867 por 7.2 millones de dólares. Posteriormente, Alaska se convirtió en el estado número 49 del país en 1959."
+    },
+    "sources": [
+      "https://www.loc.gov/collections/meeting-of-frontiers/articles-and-essays/alaska/the-alaska-purchase/",
+      "https://tile.loc.gov/storage-services/service/ll/usrep/usrep577/usrep577424/usrep577424.pdf#page=5"
+    ],
+    "hint": {
+      "en": "Think of a country that stretches across Europe and Asia.",
+      "es": "Pensá en un país que se extiende por Europa y Asia."
+    }
+  },
+  {
+    "id": "us_history_010",
+    "category": "us_history",
+    "difficulty": "easy",
+    "question": {
+      "en": "What do the 50 stars on the United States flag represent?",
+      "es": "Qué representan las 50 estrellas de la bandera de Estados Unidos?"
+    },
+    "answer": {
+      "en": "The 50 states.",
+      "es": "Los 50 estados."
+    },
+    "fact": {
+      "en": "The current fifty-star flag became official in 1960 following Hawaii's admission as a state. The flag's design has changed throughout American history as new states have joined the country.",
+      "es": "La bandera actual de cincuenta estrellas se hizo oficial en 1960 después de la incorporación de Hawái como estado. El diseño de la bandera ha cambiado a lo largo de la historia conforme nuevos estados se han incorporado al país."
+    },
+    "sources": [
+      "https://www.usa.gov/flag?linkId=52914460"
+    ],
+    "hint": {
+      "en": "Each star marks one member of the federal union.",
+      "es": "Cada estrella representa a un miembro de la unión federal."
+    }
+  },
+  {
+    "id": "north_america_general_001",
+    "category": "north_america_general",
+    "difficulty": "moderate",
+    "question": {
+      "en": "In which country was basketball invented?",
+      "es": "En qué país se inventó el básquetbol?"
+    },
+    "answer": {
+      "en": "The United States.",
+      "es": "Estados Unidos."
+    },
+    "fact": {
+      "en": "Basketball was invented in Massachusetts in 1891 by Canadian physical education instructor James Naismith. The original game used peach baskets as goals.",
+      "es": "El básquetbol fue inventado en Massachusetts en 1891 por el profesor canadiense de educación física James Naismith. En el juego original se utilizaban canastas de duraznos como aros."
+    },
+    "sources": [
+      "https://springfield.edu/about/birthplace-of-basketball"
+    ],
+    "hint": {
+      "en": "The inventor's nationality was different from the country where he invented the sport.",
+      "es": "El inventor tenía una nacionalidad diferente a la del país donde inventó el deporte."
+    }
+  },
+  {
+    "id": "north_america_general_002",
+    "category": "north_america_general",
+    "difficulty": "moderate",
+    "question": {
+      "en": "Which two countries share the longest international land border in the world?",
+      "es": "Cuáles dos países comparten la frontera terrestre internacional más larga del mundo?"
+    },
+    "answer": {
+      "en": "Canada and the United States.",
+      "es": "Canadá y Estados Unidos."
+    },
+    "fact": {
+      "en": "The border extends approximately 8,891 kilometers when the boundary between Canada and Alaska is included. It crosses a wide variety of landscapes, including mountains, forests, plains and lakes.",
+      "es": "La frontera tiene aproximadamente 8,891 kilómetros de longitud cuando se incluye el límite entre Canadá y Alaska. Atraviesa una gran variedad de paisajes, entre ellos montañas, bosques, llanuras y lagos."
+    },
+    "sources": [
+      "https://www.internationalboundarycommission.org/en/about/"
+    ],
+    "hint": {
+      "en": "The boundary runs through the Great Lakes and includes a northern stretch beside Alaska.",
+      "es": "La frontera atraviesa los Grandes Lagos e incluye un tramo al norte junto a Alaska."
+    }
+  },
+  {
+    "id": "north_america_general_003",
+    "category": "north_america_general",
+    "difficulty": "moderate",
+    "question": {
+      "en": "In which American city and state did the first Disney theme park open?",
+      "es": "En qué ciudad y estado de Estados Unidos abrió el primer parque temático de Disney?"
+    },
+    "answer": {
+      "en": "Anaheim, California.",
+      "es": "Anaheim, California."
+    },
+    "fact": {
+      "en": "Disneyland opened in California in 1955 and was developed under the direct supervision of Walt Disney. It introduced a new approach to family entertainment that influenced theme parks around the world.",
+      "es": "Disneyland abrió en California en 1955 y fue desarrollado bajo la supervisión directa de Walt Disney. Introdujo una nueva forma de entretenimiento familiar que influyó en parques temáticos de todo el mundo."
+    },
+    "sources": [
+      "https://disneyland.disney.go.com/media/dlr/content/eng/safety/Safety_Report.pdf#page=3"
+    ],
+    "hint": {
+      "en": "The park opened in 1955 in Orange County on the Pacific coast side of the country.",
+      "es": "El parque abrió en 1955 en el condado de Orange, en la región de la costa del Pacífico del país."
+    }
+  },
+  {
+    "id": "north_america_general_004",
+    "category": "north_america_general",
+    "difficulty": "easy",
+    "question": {
+      "en": "In which American state is Hollywood located?",
+      "es": "En qué estado de Estados Unidos queda Hollywood?"
+    },
+    "answer": {
+      "en": "California.",
+      "es": "California."
+    },
+    "fact": {
+      "en": "Hollywood is a neighborhood in Los Angeles that became internationally associated with the American film industry. Its famous hillside sign was originally created to advertise a real estate development.",
+      "es": "Hollywood es un sector de Los Ángeles que llegó a relacionarse internacionalmente con la industria cinematográfica estadounidense. Su famoso letrero en la colina fue creado originalmente para promocionar un proyecto inmobiliario."
+    },
+    "sources": [
+      "https://www.hollywoodsign.org/history/a-sign-is-born"
+    ],
+    "hint": {
+      "en": "Think of the state where Los Angeles and San Francisco are located.",
+      "es": "Pensá en el estado donde quedan Los Ángeles y San Francisco."
+    }
   }
 ]

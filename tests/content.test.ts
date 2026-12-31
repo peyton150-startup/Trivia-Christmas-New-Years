@@ -1,29 +1,22 @@
 import { describe, expect, it } from 'vitest';
-import { categories, difficulties, questions, totalQuestions, validateQuestions, type Question } from '../src/content';
+import { categories, difficulties, questions, totalQuestions, validateQuestions } from '../src/content';
 import { completeQuestion, initialGame, restoreGame, undoQuestion } from '../src/game';
 import { enUS, esSV } from '../src/locales';
 
 describe('question bank', () => {
-  it('defines ten categories with one question per difficulty', () => {
-    expect(categories).toHaveLength(10);
-    expect(difficulties).toHaveLength(3);
-    expect(totalQuestions).toBe(30);
+  it('uses the complete current dataset with variable difficulty distributions', () => {
+    expect(totalQuestions).toBe(questions.length);
+    expect(new Set(questions.map(q => q.category)).size).toBe(categories.length);
     expect(validateQuestions(questions)).toEqual([]);
-    expect(questions).toHaveLength(30);
-    expect(questions.filter(question => question.alternatives?.length)).toHaveLength(2);
-    expect(questions.every(question => !question.question.es.includes('¿'))).toBe(true);
-    expect(JSON.stringify(questions)).not.toMatch(/Home Alone|Panama Canal|Canal de Panamá|salvador-history-001/i);
+    expect(difficulties.every(difficulty => questions.some(q => q.difficulty === difficulty))).toBe(true);
+    expect(questions.every(q => !q.question.es.includes('¿'))).toBe(true);
+    expect(questions.some(q => questions.some(other => q.id !== other.id && q.category === other.category && q.difficulty === other.difficulty))).toBe(true);
   });
-  it('requires the complete bilingual bank in release validation', () => {
-    const fixture: Question[] = categories.flatMap(category =>
-      difficulties.map(difficulty => {
-        const id = `${category.id}-${difficulty}`;
-        return { id, category: category.id, difficulty, question: { en: `Question ${id}`, es: `Pregunta ${id}` },
-          answer: { en: `Answer ${id}`, es: `Respuesta ${id}` }, fact: { en: 'Fact', es: 'Dato' }, sources: ['https://example.com'] };
-      }));
+  it('accepts uneven distributions and rejects duplicate question IDs and missing translations', () => {
+    const fixture = questions.slice(0, 2);
     expect(validateQuestions(fixture)).toEqual([]);
-    expect(validateQuestions(fixture.slice(1))).not.toEqual([]);
     expect(validateQuestions([...fixture, fixture[0]])).not.toEqual([]);
+    expect(validateQuestions([{ ...fixture[0], answer: { en: '', es: '' } }])).not.toEqual([]);
   });
   it('keeps locale keys and values complete', () => {
     expect(Object.keys(esSV).sort()).toEqual(Object.keys(enUS).sort());
@@ -38,10 +31,10 @@ describe('game progress', () => {
     expect(completeQuestion(completed, id)).toBe(completed);
     expect(undoQuestion(completed, id).completed).toEqual([]);
   });
-  it('recovers from invalid persistence and restores valid settings', () => {
+  it('recovers from invalid persistence and discards obsolete IDs and settings', () => {
     expect(restoreGame('corrupt')).toEqual(initialGame);
     const id = questions[0].id;
     expect(restoreGame(JSON.stringify({ completed: [id, id, 'unknown', 'salvador-history-001'], timerEnabled: true, duration: 45, started: true })))
-      .toEqual({ completed: [id], timerEnabled: true, duration: 45, started: true });
+      .toEqual({ completed: [id], started: true });
   });
 });

@@ -1,10 +1,8 @@
 import { questions } from './content';
 
-export const storageKey = 'navidad-guanaca-v1';
-export const durations = [15, 30, 45, 60] as const;
-export type Duration = typeof durations[number];
-export type Game = { completed: string[]; timerEnabled: boolean; duration: Duration; started: boolean };
-export const initialGame: Game = { completed: [], timerEnabled: false, duration: 30, started: false };
+export const storageKey = 'new-years-trivia-2027-v1';
+export type Game = { completed: string[]; started: boolean };
+export const initialGame: Game = { completed: [], started: false };
 
 export function restoreGame(raw: string | null): Game {
   try {
@@ -13,8 +11,6 @@ export function restoreGame(raw: string | null): Game {
     const validIds = new Set(questions.map(question => question.id));
     return {
       completed: Array.isArray(saved.completed) ? [...new Set<string>(saved.completed.filter((id: unknown) => typeof id === 'string' && validIds.has(id)))] : [],
-      timerEnabled: saved.timerEnabled === true,
-      duration: durations.includes(saved.duration) ? saved.duration : initialGame.duration,
       started: saved.started === true,
     };
   } catch {
