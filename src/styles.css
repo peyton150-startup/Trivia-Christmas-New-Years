@@ -256,8 +256,7 @@ kbd { min-width: 46px; padding: 5px; text-align: center; background: #080F23; bo
 .category-icon { width:clamp(25px,2.4vw,54px); }
 .revealed .answer-panel.long-answer { font-size:clamp(24px,2.2vw,54px); }
 .revealed .fact { font-size:clamp(14px,1.3vw,29px); }
-.firework-number { top:70%; left:78%; width:25%; }
-.firework.completed .firework-number { top:50%; left:50%; }
+.firework-number { top:50%; left:50%; width:25%; z-index:1; line-height:1; }
 .hanging-stars > div:nth-child(-n+3), .hanging-stars > div:nth-last-child(-n+4) { opacity:.35; }
 @media(max-height:800px) and (min-width:701px) { .board .year {font-size:clamp(50px,5.6vw,90px);} .category-card .pair {font-size:clamp(12px,1.15vw,20px);} .revealed .answer-panel.long-answer {font-size:clamp(22px,2vw,30px);} }
 /* Celebration materials and atmospheric lighting */
